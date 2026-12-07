@@ -19,7 +19,7 @@ jobs:
       - name: Rebuild everything from data/raw (no network) and test
         run: make all
       - name: Site data must match what the pipeline just produced
-        run: git diff --exit-code -- web/static/data data/processed/*.json
+        run: uv run python -m pipeline.check_outputs
 
   web:
     runs-on: ubuntu-latest

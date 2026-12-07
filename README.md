@@ -81,8 +81,11 @@ Full details, row counts at each step and the apps with no report are in
   Charts draw from `web/static/data/summary.json` and `apps.json`, which the same script
   (`pipeline/analysis/claims.py`) writes from the same processed files. Every company a chart
   names also has its own claims (top 10 owners).
-- **Reproducibility:** fixed seeds, sorted outputs; `make all` twice gives byte-identical files,
-  and CI fails if the committed outputs differ from a fresh run.
+- **Reproducibility:** fixed seeds and sorted outputs, so `make all` run twice on one machine
+  gives byte-identical files. CI rebuilds everything on Linux and fails if any committed value
+  differs (`pipeline/check_outputs.py`). The one exception is the network layout's x/y
+  positions: floating-point results vary slightly across CPUs, so those may differ by up to
+  0.01.
 - **Inter-rater agreement:** not applicable; no item is labelled by hand except the
   tracker → company table, which carries one source URL per row.
 - **Independent verification:** a separate agent with fresh context checked the repo against
