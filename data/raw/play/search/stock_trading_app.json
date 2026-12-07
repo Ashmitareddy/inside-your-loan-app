@@ -1,0 +1,54 @@
+[
+ {
+  "appId": "com.msf.angelmobile",
+  "title": "Angel One: Stocks, Mutual Fund"
+ },
+ {
+  "appId": "com.nextbillion.groww",
+  "title": "Groww Stocks, Mutual Fund, IPO"
+ },
+ {
+  "appId": "com.dhan.live",
+  "title": "Dhan: Stock Market Trading App"
+ },
+ {
+  "appId": "com.kotak.neo",
+  "title": "Kotak Neo: Stock Trading App"
+ },
+ {
+  "appId": "com.tradingview.tradingviewapp",
+  "title": "TradingView: Bitcoin & crypto"
+ },
+ {
+  "appId": "in.upstox.app",
+  "title": "Upstox Stocks IPO Mutual Funds"
+ },
+ {
+  "appId": "com.fusionmedia.investing",
+  "title": "Investing.com: Stock Market"
+ },
+ {
+  "appId": "com.msf.bfsltrade",
+  "title": "Bajaj Broking: Demat & Trading"
+ },
+ {
+  "appId": "com.etoro.openbook",
+  "title": "etoro: Trade. Invest. Connect."
+ },
+ {
+  "appId": "com.smc.ace",
+  "title": "SMC Ace: Demat, Stocks & IPO"
+ },
+ {
+  "appId": "com.binance.dev",
+  "title": "Binance: Buy Bitcoin & Crypto"
+ },
+ {
+  "appId": "com.etrade.mobilepro.activity",
+  "title": "E*TRADE: Invest. Trade. Save."
+ },
+ {
+  "appId": "com.coindcx.btc",
+  "title": "CoinDCX: Bitcoin Crypto App"
+ }
+]

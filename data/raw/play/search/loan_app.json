@@ -1,0 +1,106 @@
+[
+ {
+  "appId": "com.branch_international.branch.branch_demo_android",
+  "title": "Branch Instant Personal Loan"
+ },
+ {
+  "appId": "com.balancehero.truebalance",
+  "title": "True Balance - Loan App & UPI"
+ },
+ {
+  "appId": "com.fastbanking",
+  "title": "Kissht: Instant Personal Loans"
+ },
+ {
+  "appId": "in.hanafintech",
+  "title": "PayRupik Instant Personal Loan"
+ },
+ {
+  "appId": "org.altruist.BajajExperia",
+  "title": "Bajaj Finance: EMI, Loan & UPI"
+ },
+ {
+  "appId": "com.kreditbee.android",
+  "title": "KreditBee: Personal Loans, UPI"
+ },
+ {
+  "appId": "com.mpokket.app",
+  "title": "mPokket: Instant Loan App"
+ },
+ {
+  "appId": "com.whizdm.moneyview.loans",
+  "title": "Moneyview: UPI, Personal Loans"
+ },
+ {
+  "appId": "com.pocketly",
+  "title": "Pocketly Instant Personal Loan"
+ },
+ {
+  "appId": "com.rupeeredee.app",
+  "title": "RupeeRedee - Personal Loan App"
+ },
+ {
+  "appId": "com.ideopay.user",
+  "title": "RING by Kissht: Personal Loan"
+ },
+ {
+  "appId": "com.phonepe.app",
+  "title": "PhonePe UPI, Personal Loan App"
+ },
+ {
+  "appId": "in.rebase.app",
+  "title": "Olyv: Loans & Credit Score"
+ },
+ {
+  "appId": "com.citrus.citruspay",
+  "title": "LazyPay: Loan App & Pay Later"
+ },
+ {
+  "appId": "com.fatakpay",
+  "title": "FatakPay: Loans & Insurance"
+ },
+ {
+  "appId": "com.innofinsolutions.instamoney",
+  "title": "Instant Loan App - InstaMoney"
+ },
+ {
+  "appId": "in.bajajfinservmarkets.app",
+  "title": "Bajaj Markets: Loan & Finance"
+ },
+ {
+  "appId": "com.naviapp",
+  "title": "Navi: UPI, Payments, Insurance"
+ },
+ {
+  "appId": "com.earlysalary.android",
+  "title": "Fibe: Instant Personal Loan"
+ },
+ {
+  "appId": "com.buddyloan.vls",
+  "title": "Buddy Loan - Personal Loan App"
+ },
+ {
+  "appId": "com.mobikwik_new",
+  "title": "MobiKwik: Loans, UPI & Wallet"
+ },
+ {
+  "appId": "indwin.c3.shareapp",
+  "title": "slice: UPI credit card & bank"
+ },
+ {
+  "appId": "com.phonepe.app.business",
+  "title": "PhonePe Business UPI, Loan App"
+ },
+ {
+  "appId": "com.myairtelapp",
+  "title": "Airtel: Recharge, Bank & Loans"
+ },
+ {
+  "appId": "com.idfcfirstbank.optimus",
+  "title": "IDFC FIRST Bank: MobileBanking"
+ },
+ {
+  "appId": "app.oolka.com",
+  "title": "Oolka AI: Credit Score & Loans"
+ }
+]

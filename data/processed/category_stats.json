@@ -1,0 +1,138 @@
+{
+ "tracker_count": {
+  "loan": {
+   "n": 12,
+   "median": 9.0,
+   "ci_low": 7.0,
+   "ci_high": 12.0,
+   "min": 5,
+   "max": 14
+  },
+  "bank": {
+   "n": 12,
+   "median": 5.0,
+   "ci_low": 2.5,
+   "ci_high": 7.0,
+   "min": 0,
+   "max": 9
+  },
+  "payments": {
+   "n": 10,
+   "median": 6.5,
+   "ci_low": 4.0,
+   "ci_high": 10.0,
+   "min": 1,
+   "max": 13
+  },
+  "investing": {
+   "n": 8,
+   "median": 6.0,
+   "ci_low": 5.0,
+   "ci_high": 7.0,
+   "min": 5,
+   "max": 8
+  },
+  "baseline": {
+   "n": 10,
+   "median": 6.0,
+   "ci_low": 0.0,
+   "ci_high": 30.0,
+   "min": 0,
+   "max": 33
+  },
+  "loan_minus": {
+   "bank": {
+    "diff": 4.0,
+    "ci_low": 1.0,
+    "ci_high": 8.0,
+    "excludes_zero": true
+   },
+   "payments": {
+    "diff": 2.5,
+    "ci_low": -1.5,
+    "ci_high": 7.0,
+    "excludes_zero": false
+   },
+   "investing": {
+    "diff": 3.0,
+    "ci_low": 0.5,
+    "ci_high": 6.5,
+    "excludes_zero": true
+   },
+   "baseline": {
+    "diff": 3.0,
+    "ci_low": -21.0,
+    "ci_high": 11.0,
+    "excludes_zero": false
+   }
+  }
+ },
+ "sensitive_group_count": {
+  "loan": {
+   "n": 12,
+   "median": 5.0,
+   "ci_low": 4.0,
+   "ci_high": 6.0,
+   "min": 4,
+   "max": 7
+  },
+  "bank": {
+   "n": 12,
+   "median": 8.0,
+   "ci_low": 7.0,
+   "ci_high": 8.0,
+   "min": 7,
+   "max": 8
+  },
+  "payments": {
+   "n": 10,
+   "median": 7.0,
+   "ci_low": 6.0,
+   "ci_high": 8.0,
+   "min": 4,
+   "max": 9
+  },
+  "investing": {
+   "n": 8,
+   "median": 5.0,
+   "ci_low": 5.0,
+   "ci_high": 7.0,
+   "min": 4,
+   "max": 8
+  },
+  "baseline": {
+   "n": 10,
+   "median": 2.5,
+   "ci_low": 0.0,
+   "ci_high": 4.012499999999989,
+   "min": 0,
+   "max": 6
+  },
+  "loan_minus": {
+   "bank": {
+    "diff": -3.0,
+    "ci_low": -4.0,
+    "ci_high": -1.0,
+    "excludes_zero": true
+   },
+   "payments": {
+    "diff": -2.0,
+    "ci_low": -4.0,
+    "ci_high": -0.5,
+    "excludes_zero": true
+   },
+   "investing": {
+    "diff": 0.0,
+    "ci_low": -2.0,
+    "ci_high": 1.0,
+    "excludes_zero": false
+   },
+   "baseline": {
+    "diff": 2.5,
+    "ci_low": 0.0,
+    "ci_high": 5.0,
+    "excludes_zero": false
+   }
+  }
+ }
+}

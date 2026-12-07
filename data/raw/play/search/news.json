@@ -1,0 +1,106 @@
+[
+ {
+  "appId": "com.google.android.apps.magazines",
+  "title": "Google News - Daily Headlines"
+ },
+ {
+  "appId": "com.cardfeed.video_public",
+  "title": "Public - Indian Local Videos"
+ },
+ {
+  "appId": "com.eterno",
+  "title": "Dailyhunt - News & Magazines"
+ },
+ {
+  "appId": "sun.way2sms.hyd.com",
+  "title": "Way2News Daily News App"
+ },
+ {
+  "appId": "com.ak.ta.dainikbhaskar.activity",
+  "title": "Hindi News by Dainik Bhaskar"
+ },
+ {
+  "appId": "com.foxnews.android",
+  "title": "FOX News - Daily Breaking News"
+ },
+ {
+  "appId": "com.opera.app.news",
+  "title": "Opera News: breaking & local"
+ },
+ {
+  "appId": "com.nytimes.android",
+  "title": "NYTimes: US and Global News"
+ },
+ {
+  "appId": "com.zumobi.msnbc",
+  "title": "NBC News: Breaking News & Live"
+ },
+ {
+  "appId": "com.cnn.mobile.android.phone",
+  "title": "CNN: Live & Breaking News"
+ },
+ {
+  "appId": "com.nis.app",
+  "title": "Inshorts - News in 60 words"
+ },
+ {
+  "appId": "mnn.Android",
+  "title": "AP News: World & Local"
+ },
+ {
+  "appId": "com.economist.lamarr",
+  "title": "The Economist - News, Podcasts"
+ },
+ {
+  "appId": "com.indianexpress.android",
+  "title": "Indian Express Latest News App"
+ },
+ {
+  "appId": "com.microsoft.amp.apps.bingnews",
+  "title": "MSN"
+ },
+ {
+  "appId": "com.bloomberg.android.plus",
+  "title": "Bloomberg: Finance Market News"
+ },
+ {
+  "appId": "com.checkitt",
+  "title": "Ground News"
+ },
+ {
+  "appId": "com.ak.ta.divya.bhaskar.activity",
+  "title": "Gujarati News by Divya Bhaskar"
+ },
+ {
+  "appId": "com.aljazeera.mobile",
+  "title": "Al Jazeera - الجزيرة"
+ },
+ {
+  "appId": "com.kagi.news",
+  "title": "Kagi News"
+ },
+ {
+  "appId": "com.devhd.feedly",
+  "title": "Feedly - Smarter News Reader"
+ },
+ {
+  "appId": "android.AbcApplication",
+  "title": "ABC NEWS"
+ },
+ {
+  "appId": "jp.gocro.smartnews.android",
+  "title": "SmartNews: Local Breaking News"
+ },
+ {
+  "appId": "com.cnbc.client",
+  "title": "CNBC: Business & Stock News"
+ },
+ {
+  "appId": "wsj.reader_sp",
+  "title": "The Wall Street Journal"
+ },
+ {
+  "appId": "com.haystack.android",
+  "title": "Haystack News: Local TV News"
+ }
+]

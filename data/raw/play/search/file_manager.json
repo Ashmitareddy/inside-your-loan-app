@@ -1,0 +1,62 @@
+[
+ {
+  "appId": "com.google.android.apps.nbu.files",
+  "title": "Files by Google"
+ },
+ {
+  "appId": "com.alphainventor.filemanager",
+  "title": "File Manager"
+ },
+ {
+  "appId": "com.mi.android.globalFileexplorer",
+  "title": "File Manager"
+ },
+ {
+  "appId": "files.fileexplorer.filemanager",
+  "title": "File Manager"
+ },
+ {
+  "appId": "ru.zdevs.zarchiver",
+  "title": "ZArchiver"
+ },
+ {
+  "appId": "com.cxinventor.file.explorer",
+  "title": "Cx File Explorer"
+ },
+ {
+  "appId": "pl.solidexplorer2",
+  "title": "Solid Explorer File Manager"
+ },
+ {
+  "appId": "com.sec.android.app.myfiles",
+  "title": "Samsung My Files"
+ },
+ {
+  "appId": "com.filemanager.managefile.file.explorer.extractfile.fileextractor",
+  "title": "File Manager"
+ },
+ {
+  "appId": "com.microsoft.skydrive",
+  "title": "Microsoft OneDrive"
+ },
+ {
+  "appId": "com.dropbox.android",
+  "title": "Dropbox: Files & Cloud Storage"
+ },
+ {
+  "appId": "com.google.android.apps.docs",
+  "title": "Google Drive"
+ },
+ {
+  "appId": "com.lonelycatgames.Xplore",
+  "title": "X-plore File Manager"
+ },
+ {
+  "appId": "com.mobisystems.fileman",
+  "title": "File Commander - File Manager"
+ },
+ {
+  "appId": "com.metago.astro",
+  "title": "ASTRO File Manager & Cleaner"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "appId": "com.iexceed.appzillon.ippbMB",
+  "title": "IPPB Mobile Banking"
+ },
+ {
+  "appId": "com.hdfcbank.android.now",
+  "title": "HDFC Bank App: Banking & Cards"
+ },
+ {
+  "appId": "com.bankofbaroda.mconnect",
+  "title": "bob World:Banking & Experience"
+ },
+ {
+  "appId": "com.iexceed.ib.digitalbankingprod",
+  "title": "IndSMART IndianBank Mobile App"
+ },
+ {
+  "appId": "com.axis.mobile",
+  "title": "Axis Mobile: Pay, Invest & UPI"
+ },
+ {
+  "appId": "com.csam.icici.bank.imobile",
+  "title": "iMobile: Loan, Cards & Banking"
+ },
+ {
+  "appId": "com.sbi.lotusintouch",
+  "title": "YONO SBI: Banking, UPI & Pay"
+ },
+ {
+  "appId": "com.boi.ua.android",
+  "title": "BOI Mobile"
+ },
+ {
+  "appId": "com.idfcfirstbank.optimus",
+  "title": "IDFC FIRST Bank: MobileBanking"
+ },
+ {
+  "appId": "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+  "title": "Kotak Bank: 811 Mobile App"
+ },
+ {
+  "appId": "com.canarabank.mobility",
+  "title": "Canara ai1- Mobile Banking App"
+ },
+ {
+  "appId": "com.ausmallfinancebank.amb",
+  "title": "AU 0101: Mobile Banking App"
+ },
+ {
+  "appId": "com.infrasoft.uboi",
+  "title": "Union ease - Mobile Banking"
+ },
+ {
+  "appId": "com.google.android.apps.nbu.paisa.user",
+  "title": "Google Pay: Secure UPI payment"
+ },
+ {
+  "appId": "com.bbl.mobilebanking",
+  "title": "Bangkok Bank Mobile Banking"
+ },
+ {
+  "appId": "com.Version1",
+  "title": "PNB ONE"
+ },
+ {
+  "appId": "com.rbs.mobile.android.natwest",
+  "title": "NatWest Mobile Banking"
+ },
+ {
+  "appId": "com.iob.iobconnect",
+  "title": "IOB Connect - Mobile Banking"
+ },
+ {
+  "appId": "com.scotiabank.banking",
+  "title": "Scotiabank Mobile Banking"
+ },
+ {
+  "appId": "in.org.npci.upiapp",
+  "title": "BHIM Bharat's Own Payments App"
+ },
+ {
+  "appId": "com.cibc.android.mobi",
+  "title": "CIBC Mobile Banking®"
+ },
+ {
+  "appId": "com.indusind.indie",
+  "title": "IndusInd Bank: Savings A/C, FD"
+ }
+]

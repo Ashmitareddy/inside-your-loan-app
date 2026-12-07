@@ -1,0 +1,22 @@
+{
+  "apps_in_list": 64,
+  "apps_with_report": 52,
+  "apps_without_report": [
+    "com.balancehero.truebalance",
+    "in.hanafintech",
+    "com.pocketly",
+    "in.rebase.app",
+    "app.oolka.com",
+    "money.gocredit.ai",
+    "com.ltfs.d2c",
+    "in.loanfront.android",
+    "com.incred.customer",
+    "com.boi.ua.android",
+    "com.hdfcbank.payzapp",
+    "money.super.payments"
+  ],
+  "tracker_rows_parsed": 412,
+  "tracker_rows_after_dedup": 412,
+  "permission_rows_parsed": 1882,
+  "permission_rows_after_dedup": 1880
+}

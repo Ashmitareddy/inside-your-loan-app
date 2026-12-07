@@ -1,0 +1,122 @@
+[
+ {
+  "appId": "com.bvl.weatherapp",
+  "title": "Weather"
+ },
+ {
+  "appId": "com.google.android.apps.weather",
+  "title": "Weather"
+ },
+ {
+  "appId": "de.wetteronline.wetterapp",
+  "title": "Weather & Radar Forecast"
+ },
+ {
+  "appId": "com.inmobi.weather",
+  "title": "Weather"
+ },
+ {
+  "appId": "com.weather.nold.forecast",
+  "title": "Live Weather: Weather Forecast"
+ },
+ {
+  "appId": "com.coloros.weather2",
+  "title": "Weather"
+ },
+ {
+  "appId": "aplicacion.tiempo",
+  "title": "Weather Radar - Meteored News"
+ },
+ {
+  "appId": "com.windyty.android",
+  "title": "Windy.com - Weather Forecast"
+ },
+ {
+  "appId": "com.weather.Weather",
+  "title": "The Weather Channel - Radar"
+ },
+ {
+  "appId": "com.msstudios.weather",
+  "title": "Weather"
+ },
+ {
+  "appId": "com.yahoo.mobile.client.android.weather",
+  "title": "Yahoo Weather: Forecast & Maps"
+ },
+ {
+  "appId": "com.wunderground.android.weather",
+  "title": "Weather data & microclimate : "
+ },
+ {
+  "appId": "mobi.lockdown.weather",
+  "title": "Today Weather: Radar & Widgets"
+ },
+ {
+  "appId": "aplicacionpago.tiempo",
+  "title": "Weather 14 Days - Meteored Pro"
+ },
+ {
+  "appId": "com.anonlab.weather",
+  "title": "Weather"
+ },
+ {
+  "appId": "com.miui.weather2",
+  "title": "Weather - By Xiaomi"
+ },
+ {
+  "appId": "no.nrk.yr",
+  "title": "Yr"
+ },
+ {
+  "appId": "com.appstore.weather",
+  "title": "Weather"
+ },
+ {
+  "appId": "com.airvisual",
+  "title": "IQAir AirVisual | Air Quality"
+ },
+ {
+  "appId": "com.accuweather.android",
+  "title": "AccuWeather: Weather Radar"
+ },
+ {
+  "appId": "com.weather.forecast.weatherchannel",
+  "title": "Weather app"
+ },
+ {
+  "appId": "com.forecasts.noaa.live.weather",
+  "title": "Live Weather: Daily Forecast"
+ },
+ {
+  "appId": "com.weawow",
+  "title": "Weather & Widget - Weawow"
+ },
+ {
+  "appId": "com.neave.zoomearth",
+  "title": "Zoom Earth - Weather Forecast"
+ },
+ {
+  "appId": "com.wetter.androidclient",
+  "title": "weather24: Forecast & Radar"
+ },
+ {
+  "appId": "net.oneplus.weather",
+  "title": "OnePlus Weather"
+ },
+ {
+  "appId": "wni.WeathernewsTouch.jp",
+  "title": "Weathernews Weather Forecast"
+ },
+ {
+  "appId": "com.handmark.expressweather",
+  "title": "1Weather: Forecast & Radar"
+ },
+ {
+  "appId": "life.channel.accurate.local.weather.forecast",
+  "title": "Local Weather：Weather Forecast"
+ },
+ {
+  "appId": "com.helloweatherapp",
+  "title": "Hello Weather"
+ }
+]

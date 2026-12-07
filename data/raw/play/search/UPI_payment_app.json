@@ -1,0 +1,70 @@
+[
+ {
+  "appId": "net.one97.paytm",
+  "title": "Paytm: Secure UPI Payments"
+ },
+ {
+  "appId": "com.naviapp",
+  "title": "Navi: UPI, Payments, Insurance"
+ },
+ {
+  "appId": "in.org.npci.upiapp",
+  "title": "BHIM Bharat's Own Payments App"
+ },
+ {
+  "appId": "com.phonepe.app",
+  "title": "PhonePe UPI, Personal Loan App"
+ },
+ {
+  "appId": "money.super.payments",
+  "title": "super.money - UPI by Flipkart"
+ },
+ {
+  "appId": "com.google.android.apps.nbu.paisa.user",
+  "title": "Google Pay: Secure UPI payment"
+ },
+ {
+  "appId": "com.postpe.app",
+  "title": "BharatPe UPI Payment, Loan App"
+ },
+ {
+  "appId": "com.freecharge.android",
+  "title": "Freecharge UPI & Bill Payments"
+ },
+ {
+  "appId": "com.mobikwik_new",
+  "title": "MobiKwik: Loans, UPI & Wallet"
+ },
+ {
+  "appId": "com.tatadigital.tcp",
+  "title": "Tata Neu: UPI, Cards, Rewards"
+ },
+ {
+  "appId": "org.altruist.BajajExperia",
+  "title": "Bajaj Finance: EMI, Loan & UPI"
+ },
+ {
+  "appId": "com.hdfcbank.payzapp",
+  "title": "PayZapp UPI Wallet, Pixel Card"
+ },
+ {
+  "appId": "com.fampay.in",
+  "title": "FamApp by Trio: UPI & Card"
+ },
+ {
+  "appId": "com.dreamplug.androidapp",
+  "title": "CRED: Credit Cards, Bills, UPI"
+ },
+ {
+  "appId": "com.canarabhim.upiapp.mobility",
+  "title": "Canara ai1Pe UPI - Payment App"
+ },
+ {
+  "appId": "com.phonepe.app.business",
+  "title": "PhonePe Business UPI, Loan App"
+ },
+ {
+  "appId": "com.sbi.lotusintouch",
+  "title": "YONO SBI: Banking, UPI & Pay"
+ }
+]

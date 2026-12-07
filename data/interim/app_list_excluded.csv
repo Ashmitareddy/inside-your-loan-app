@@ -1,0 +1,23 @@
+package_id,app_name,reason
+com.infonow.bofa,Bank of America Mobile Banking,US bank (Bank of America); not an Indian provider
+com.sbg.mobile.phone,Standard Bank / Stanbic Bank,South African bank (Standard Bank / Stanbic)
+id.co.bankbkemobile.digitalbank,SeaBank,Indonesian bank (SeaBank Indonesia)
+com.bbl.mobilebanking,Bangkok Bank Mobile Banking,Thai bank (Bangkok Bank)
+com.rbs.mobile.android.natwest,NatWest Mobile Banking,UK bank (NatWest)
+com.tradingview.tradingviewapp,TradingView: Bitcoin & crypto,"global charting service, not an Indian broker"
+com.fusionmedia.investing,Investing.com: Stock Market,"global market-news site, not a broker"
+com.binance.dev,Binance: Buy Bitcoin & Crypto,"global crypto exchange, not an Indian broker"
+com.Version1,PNB ONE,no category keyword in title
+com.lydia,Sumeria — Banking Account AI,no category keyword in title
+team.opay.pay,OPay,no category keyword in title
+com.itau,"Banco Itaú: Conta, Cartão e +",no category keyword in title
+com.iob.iobconnect,IOB Connect - Mobile Banking,no category keyword in title
+br.gov.caixa.fgts.trabalhador,FGTS,no category keyword in title
+com.cibc.android.mobi,CIBC Mobile Banking®,no category keyword in title
+com.rnsapps.ifsccodes,Net Banking For All Bank,no category keyword in title
+com.coindcx.btc,CoinDCX: Bitcoin Crypto App,no category keyword in title
+com.coloros.weather2,Weather,preinstalled phone-maker app
+com.miui.weather2,Weather - By Xiaomi,preinstalled phone-maker app
+com.sec.android.app.popupcalculator,Samsung Calculator,preinstalled phone-maker app
+com.miui.calculator,Calculator,preinstalled phone-maker app
+com.sec.android.app.myfiles,Samsung My Files,preinstalled phone-maker app

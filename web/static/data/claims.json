@@ -1,0 +1,3035 @@
+[
+ {
+  "id": "apps_in_list",
+  "value": 64,
+  "unit": "count",
+  "n": null,
+  "description": "Apps selected by rule",
+  "source_file": "data/app_list.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "apps_with_report",
+  "value": 52,
+  "unit": "count",
+  "n": 64,
+  "description": "Apps with an Exodus report",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "apps_without_report",
+  "value": 12,
+  "unit": "count",
+  "n": 64,
+  "description": "Apps with no Exodus report",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "n_loan",
+  "value": 12,
+  "unit": "count",
+  "n": null,
+  "description": "loan apps with a report",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "n_bank",
+  "value": 12,
+  "unit": "count",
+  "n": null,
+  "description": "bank apps with a report",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "n_payments",
+  "value": 10,
+  "unit": "count",
+  "n": null,
+  "description": "payments apps with a report",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "n_investing",
+  "value": 8,
+  "unit": "count",
+  "n": null,
+  "description": "investing apps with a report",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "n_baseline",
+  "value": 10,
+  "unit": "count",
+  "n": null,
+  "description": "baseline apps with a report",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "report_date_min",
+  "value": "2021-06-10",
+  "unit": "date",
+  "n": 52,
+  "description": "Oldest Exodus report used",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "report_date_max",
+  "value": "2026-11-29",
+  "unit": "date",
+  "n": 52,
+  "description": "Newest Exodus report used",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "median_report_date_loan",
+  "value": "2023-06-09",
+  "unit": "date",
+  "n": 12,
+  "description": "Median Exodus report date, loan apps",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "median_report_date_bank",
+  "value": "2026-07-14",
+  "unit": "date",
+  "n": 12,
+  "description": "Median Exodus report date, bank apps",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "median_report_date_payments",
+  "value": "2026-08-29",
+  "unit": "date",
+  "n": 10,
+  "description": "Median Exodus report date, payments apps",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "median_report_date_investing",
+  "value": "2025-07-19",
+  "unit": "date",
+  "n": 8,
+  "description": "Median Exodus report date, investing apps",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "median_report_date_baseline",
+  "value": "2026-10-08",
+  "unit": "date",
+  "n": 10,
+  "description": "Median Exodus report date, baseline apps",
+  "source_file": "data/processed/reports.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "access_date",
+  "value": "2026-12-07",
+  "unit": "date",
+  "n": null,
+  "description": "Date sources were accessed",
+  "source_file": "data/curated/rbi_quotes.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "n_finance_terms",
+  "value": 12,
+  "unit": "count",
+  "n": null,
+  "description": "Finance search terms",
+  "source_file": "pipeline/ingest/app_list.py",
+  "computed_by": "constant len(FINANCE_TERMS) in pipeline/ingest/app_list.py"
+ },
+ {
+  "id": "n_baseline_terms",
+  "value": 5,
+  "unit": "count",
+  "n": null,
+  "description": "Non-finance search terms",
+  "source_file": "pipeline/ingest/app_list.py",
+  "computed_by": "constant len(BASELINE_TERMS) in pipeline/ingest/app_list.py"
+ },
+ {
+  "id": "min_installs",
+  "value": 100000,
+  "unit": "installs",
+  "n": null,
+  "description": "Minimum install bucket",
+  "source_file": "pipeline/ingest/app_list.py",
+  "computed_by": "constant MIN_INSTALLS in pipeline/ingest/app_list.py"
+ },
+ {
+  "id": "loan_target",
+  "value": 20,
+  "unit": "count",
+  "n": null,
+  "description": "Loan apps selected",
+  "source_file": "pipeline/ingest/app_list.py",
+  "computed_by": "constant TARGET['loan'] in pipeline/ingest/app_list.py"
+ },
+ {
+  "id": "loan_small_draw",
+  "value": 5,
+  "unit": "count",
+  "n": null,
+  "description": "Loan apps drawn from smaller half",
+  "source_file": "pipeline/ingest/app_list.py",
+  "computed_by": "constant LOAN_SMALL_DRAW in pipeline/ingest/app_list.py"
+ },
+ {
+  "id": "n_boot",
+  "value": 1000,
+  "unit": "count",
+  "n": null,
+  "description": "Bootstrap resamples",
+  "source_file": "pipeline/analysis/metrics.py",
+  "computed_by": "constant N_BOOT in pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_level",
+  "value": 0.95,
+  "unit": "percent",
+  "n": null,
+  "description": "Confidence level",
+  "source_file": "pipeline/analysis/metrics.py",
+  "computed_by": "constant CI_LEVEL in pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "twin_jaccard",
+  "value": 0.9,
+  "unit": "percent",
+  "n": null,
+  "description": "Jaccard threshold for SDK twins",
+  "source_file": "pipeline/analysis/network.py",
+  "computed_by": "constant TWIN_JACCARD in pipeline/analysis/network.py"
+ },
+ {
+  "id": "twin_min_trackers",
+  "value": 5,
+  "unit": "count",
+  "n": null,
+  "description": "Min trackers for SDK twins",
+  "source_file": "pipeline/analysis/network.py",
+  "computed_by": "constant TWIN_MIN_TRACKERS in pipeline/analysis/network.py"
+ },
+ {
+  "id": "small_n",
+  "value": 30,
+  "unit": "count",
+  "n": null,
+  "description": "Groups below this n are flagged as small samples",
+  "source_file": "pipeline/analysis/metrics.py",
+  "computed_by": "constant SMALL_N in pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "n_sensitive_groups",
+  "value": 9,
+  "unit": "count",
+  "n": null,
+  "description": "Sensitive permission groups",
+  "source_file": "pipeline/analysis/metrics.py",
+  "computed_by": "constant len(SENSITIVE_GROUPS) in pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "distinct_trackers",
+  "value": 62,
+  "unit": "trackers",
+  "n": 52,
+  "description": "Distinct tracker signatures found across all apps with a report",
+  "source_file": "data/processed/app_trackers.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "total_tracker_hits",
+  "value": 412,
+  "unit": "count",
+  "n": 52,
+  "description": "App-tracker pairs (sum of tracker counts)",
+  "source_file": "data/processed/app_trackers.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "median_trackers_loan",
+  "value": 9,
+  "unit": "trackers",
+  "n": 12,
+  "description": "median of tracker_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_trackers_loan",
+  "value": 7,
+  "unit": "trackers",
+  "n": 12,
+  "description": "ci_low of tracker_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_trackers_loan",
+  "value": 12,
+  "unit": "trackers",
+  "n": 12,
+  "description": "ci_high of tracker_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_trackers_loan",
+  "value": 14,
+  "unit": "trackers",
+  "n": 12,
+  "description": "max of tracker_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_trackers_bank",
+  "value": 5,
+  "unit": "trackers",
+  "n": 12,
+  "description": "median of tracker_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_trackers_bank",
+  "value": 2.5,
+  "unit": "trackers",
+  "n": 12,
+  "description": "ci_low of tracker_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_trackers_bank",
+  "value": 7,
+  "unit": "trackers",
+  "n": 12,
+  "description": "ci_high of tracker_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_trackers_bank",
+  "value": 9,
+  "unit": "trackers",
+  "n": 12,
+  "description": "max of tracker_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_trackers_payments",
+  "value": 6.5,
+  "unit": "trackers",
+  "n": 10,
+  "description": "median of tracker_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_trackers_payments",
+  "value": 4,
+  "unit": "trackers",
+  "n": 10,
+  "description": "ci_low of tracker_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_trackers_payments",
+  "value": 10,
+  "unit": "trackers",
+  "n": 10,
+  "description": "ci_high of tracker_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_trackers_payments",
+  "value": 13,
+  "unit": "trackers",
+  "n": 10,
+  "description": "max of tracker_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_trackers_investing",
+  "value": 6,
+  "unit": "trackers",
+  "n": 8,
+  "description": "median of tracker_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_trackers_investing",
+  "value": 5,
+  "unit": "trackers",
+  "n": 8,
+  "description": "ci_low of tracker_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_trackers_investing",
+  "value": 7,
+  "unit": "trackers",
+  "n": 8,
+  "description": "ci_high of tracker_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_trackers_investing",
+  "value": 8,
+  "unit": "trackers",
+  "n": 8,
+  "description": "max of tracker_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_trackers_baseline",
+  "value": 6,
+  "unit": "trackers",
+  "n": 10,
+  "description": "median of tracker_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_trackers_baseline",
+  "value": 0,
+  "unit": "trackers",
+  "n": 10,
+  "description": "ci_low of tracker_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_trackers_baseline",
+  "value": 30,
+  "unit": "trackers",
+  "n": 10,
+  "description": "ci_high of tracker_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_trackers_baseline",
+  "value": 33,
+  "unit": "trackers",
+  "n": 10,
+  "description": "max of tracker_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_bank",
+  "value": 4,
+  "unit": "trackers",
+  "n": null,
+  "description": "median tracker_count: loan minus bank",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_bank_ci_low",
+  "value": 1,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI low of loan minus bank",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_bank_ci_high",
+  "value": 8,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI high of loan minus bank",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_payments",
+  "value": 2.5,
+  "unit": "trackers",
+  "n": null,
+  "description": "median tracker_count: loan minus payments",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_payments_ci_low",
+  "value": -1.5,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI low of loan minus payments",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_payments_ci_high",
+  "value": 7,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI high of loan minus payments",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_investing",
+  "value": 3,
+  "unit": "trackers",
+  "n": null,
+  "description": "median tracker_count: loan minus investing",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_investing_ci_low",
+  "value": 0.5,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI low of loan minus investing",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_investing_ci_high",
+  "value": 6.5,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI high of loan minus investing",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_baseline",
+  "value": 3,
+  "unit": "trackers",
+  "n": null,
+  "description": "median tracker_count: loan minus baseline",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_baseline_ci_low",
+  "value": -21,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI low of loan minus baseline",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_trackers_loan_baseline_ci_high",
+  "value": 11,
+  "unit": "trackers",
+  "n": null,
+  "description": "95% CI high of loan minus baseline",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_sensgroups_loan",
+  "value": 5,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "median of sensitive_group_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_sensgroups_loan",
+  "value": 4,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "ci_low of sensitive_group_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_sensgroups_loan",
+  "value": 6,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "ci_high of sensitive_group_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_sensgroups_loan",
+  "value": 7,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "max of sensitive_group_count among loan apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_sensgroups_bank",
+  "value": 8,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "median of sensitive_group_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_sensgroups_bank",
+  "value": 7,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "ci_low of sensitive_group_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_sensgroups_bank",
+  "value": 8,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "ci_high of sensitive_group_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_sensgroups_bank",
+  "value": 8,
+  "unit": "permission groups",
+  "n": 12,
+  "description": "max of sensitive_group_count among bank apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_sensgroups_payments",
+  "value": 7,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "median of sensitive_group_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_sensgroups_payments",
+  "value": 6,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "ci_low of sensitive_group_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_sensgroups_payments",
+  "value": 8,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "ci_high of sensitive_group_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_sensgroups_payments",
+  "value": 9,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "max of sensitive_group_count among payments apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_sensgroups_investing",
+  "value": 5,
+  "unit": "permission groups",
+  "n": 8,
+  "description": "median of sensitive_group_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_sensgroups_investing",
+  "value": 5,
+  "unit": "permission groups",
+  "n": 8,
+  "description": "ci_low of sensitive_group_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_sensgroups_investing",
+  "value": 7,
+  "unit": "permission groups",
+  "n": 8,
+  "description": "ci_high of sensitive_group_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_sensgroups_investing",
+  "value": 8,
+  "unit": "permission groups",
+  "n": 8,
+  "description": "max of sensitive_group_count among investing apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "median_sensgroups_baseline",
+  "value": 2.5,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "median of sensitive_group_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_low_sensgroups_baseline",
+  "value": 0,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "ci_low of sensitive_group_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "ci_high_sensgroups_baseline",
+  "value": 4.0125,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "ci_high of sensitive_group_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_sensgroups_baseline",
+  "value": 6,
+  "unit": "permission groups",
+  "n": 10,
+  "description": "max of sensitive_group_count among baseline apps (CI: bootstrap 95%, 1,000 resamples)",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_bank",
+  "value": -3,
+  "unit": "permission groups",
+  "n": null,
+  "description": "median sensitive_group_count: loan minus bank",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_bank_ci_low",
+  "value": -4,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI low of loan minus bank",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_bank_ci_high",
+  "value": -1,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI high of loan minus bank",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_payments",
+  "value": -2,
+  "unit": "permission groups",
+  "n": null,
+  "description": "median sensitive_group_count: loan minus payments",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_payments_ci_low",
+  "value": -4,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI low of loan minus payments",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_payments_ci_high",
+  "value": -0.5,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI high of loan minus payments",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_investing",
+  "value": 0,
+  "unit": "permission groups",
+  "n": null,
+  "description": "median sensitive_group_count: loan minus investing",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_investing_ci_low",
+  "value": -2,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI low of loan minus investing",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_investing_ci_high",
+  "value": 1,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI high of loan minus investing",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_baseline",
+  "value": 2.5,
+  "unit": "permission groups",
+  "n": null,
+  "description": "median sensitive_group_count: loan minus baseline",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_baseline_ci_low",
+  "value": 0,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI low of loan minus baseline",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "diff_sensgroups_loan_baseline_ci_high",
+  "value": 5,
+  "unit": "permission groups",
+  "n": null,
+  "description": "95% CI high of loan minus baseline",
+  "source_file": "data/processed/category_stats.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "max_trackers_app",
+  "value": "Public",
+  "unit": "app",
+  "n": null,
+  "description": "App with the most tracker signatures",
+  "source_file": "data/processed/app_metrics.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "max_trackers",
+  "value": 33,
+  "unit": "trackers",
+  "n": null,
+  "description": "Most tracker signatures in one app",
+  "source_file": "data/processed/app_metrics.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "apps_zero_trackers",
+  "value": 4,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with no tracker signatures",
+  "source_file": "data/processed/app_metrics.parquet",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner1_source",
+  "value": "https://firebase.google.com/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #1: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner1_name",
+  "value": "Google",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #1 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_apps",
+  "value": 47,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_share",
+  "value": 0.9038,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_apps_loan",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_share_loan",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_apps_bank",
+  "value": 10,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_share_bank",
+  "value": 0.8333,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_apps_payments",
+  "value": 10,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_share_payments",
+  "value": 1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_apps_investing",
+  "value": 8,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_share_investing",
+  "value": 1,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_apps_baseline",
+  "value": 7,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner1_share_baseline",
+  "value": 0.7,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #1",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_source",
+  "value": "https://reports.exodus-privacy.eu.org/en/trackers/12/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #2: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner2_name",
+  "value": "AppsFlyer",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #2 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_apps",
+  "value": 32,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_share",
+  "value": 0.6154,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_apps_loan",
+  "value": 9,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_share_loan",
+  "value": 0.75,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_apps_bank",
+  "value": 5,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_share_bank",
+  "value": 0.4167,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_apps_payments",
+  "value": 7,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_share_payments",
+  "value": 0.7,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_apps_investing",
+  "value": 7,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_share_investing",
+  "value": 0.875,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_apps_baseline",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner2_share_baseline",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #2",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_source",
+  "value": "https://developers.facebook.com/docs/android",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #3: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner3_name",
+  "value": "Meta",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #3 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_apps",
+  "value": 21,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_share",
+  "value": 0.4038,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_apps_loan",
+  "value": 9,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_share_loan",
+  "value": 0.75,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_apps_bank",
+  "value": 1,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_share_bank",
+  "value": 0.0833,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_apps_payments",
+  "value": 3,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_share_payments",
+  "value": 0.3,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_apps_investing",
+  "value": 3,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_share_investing",
+  "value": 0.375,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_apps_baseline",
+  "value": 5,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner3_share_baseline",
+  "value": 0.5,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #3",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_source",
+  "value": "https://clevertap.com/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #4: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner4_name",
+  "value": "CleverTap",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #4 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_apps",
+  "value": 20,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_share",
+  "value": 0.3846,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_apps_loan",
+  "value": 6,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_share_loan",
+  "value": 0.5,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_apps_bank",
+  "value": 9,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_share_bank",
+  "value": 0.75,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_apps_payments",
+  "value": 0,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_share_payments",
+  "value": 0,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_apps_investing",
+  "value": 5,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_share_investing",
+  "value": 0.625,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_apps_baseline",
+  "value": 0,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner4_share_baseline",
+  "value": 0,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #4",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_source",
+  "value": "https://mixpanel.com/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #5: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner5_name",
+  "value": "Mixpanel",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #5 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_apps",
+  "value": 14,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_share",
+  "value": 0.2692,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_apps_loan",
+  "value": 5,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_share_loan",
+  "value": 0.4167,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_apps_bank",
+  "value": 2,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_share_bank",
+  "value": 0.1667,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_apps_payments",
+  "value": 2,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_share_payments",
+  "value": 0.2,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_apps_investing",
+  "value": 3,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_share_investing",
+  "value": 0.375,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_apps_baseline",
+  "value": 2,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner5_share_baseline",
+  "value": 0.2,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #5",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_source",
+  "value": "https://sentry.io/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #6: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner6_name",
+  "value": "Sentry",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #6 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_apps",
+  "value": 14,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_share",
+  "value": 0.2692,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_apps_loan",
+  "value": 3,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_share_loan",
+  "value": 0.25,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_apps_bank",
+  "value": 2,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_share_bank",
+  "value": 0.1667,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_apps_payments",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_share_payments",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_apps_investing",
+  "value": 4,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_share_investing",
+  "value": 0.5,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_apps_baseline",
+  "value": 1,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner6_share_baseline",
+  "value": 0.1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #6",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_source",
+  "value": "https://iabtechlab.com/standards/open-measurement-sdk/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #7: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner7_name",
+  "value": "IAB Tech Lab",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #7 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_apps",
+  "value": 9,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_share",
+  "value": 0.1731,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_apps_loan",
+  "value": 1,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_share_loan",
+  "value": 0.0833,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_apps_bank",
+  "value": 0,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_share_bank",
+  "value": 0,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_apps_payments",
+  "value": 3,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_share_payments",
+  "value": 0.3,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_apps_investing",
+  "value": 0,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_share_investing",
+  "value": 0,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_apps_baseline",
+  "value": 5,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner7_share_baseline",
+  "value": 0.5,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #7",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_source",
+  "value": "https://www.moengage.com/company/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #8: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner8_name",
+  "value": "MoEngage",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #8 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_apps",
+  "value": 8,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_share",
+  "value": 0.1538,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_apps_loan",
+  "value": 3,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_share_loan",
+  "value": 0.25,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_apps_bank",
+  "value": 2,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_share_bank",
+  "value": 0.1667,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_apps_payments",
+  "value": 2,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_share_payments",
+  "value": 0.2,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_apps_investing",
+  "value": 0,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_share_investing",
+  "value": 0,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_apps_baseline",
+  "value": 1,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner8_share_baseline",
+  "value": 0.1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #8",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_source",
+  "value": "https://www.bugsnag.com/",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #9: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner9_name",
+  "value": "SmartBear",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #9 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_apps",
+  "value": 8,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_share",
+  "value": 0.1538,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_apps_loan",
+  "value": 4,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_share_loan",
+  "value": 0.3333,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_apps_bank",
+  "value": 0,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_share_bank",
+  "value": 0,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_apps_payments",
+  "value": 2,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_share_payments",
+  "value": 0.2,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_apps_investing",
+  "value": 1,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_share_investing",
+  "value": 0.125,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_apps_baseline",
+  "value": 1,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner9_share_baseline",
+  "value": 0.1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #9",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_source",
+  "value": "http://www.amplitude.com",
+  "unit": "url",
+  "n": null,
+  "description": "Source for owner #10: cited page for its most common tracker",
+  "source_file": "data/curated/tracker_owner.csv",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "owner10_name",
+  "value": "Amplitude",
+  "unit": "company",
+  "n": null,
+  "description": "Parent company ranked #10 by apps containing its code",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_apps",
+  "value": 7,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_share",
+  "value": 0.1346,
+  "unit": "percent",
+  "n": 52,
+  "description": "Share of apps, owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_apps_loan",
+  "value": 1,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_share_loan",
+  "value": 0.0833,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_apps_bank",
+  "value": 0,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_share_bank",
+  "value": 0,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_apps_payments",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_share_payments",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_apps_investing",
+  "value": 1,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_share_investing",
+  "value": 0.125,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_apps_baseline",
+  "value": 1,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "owner10_share_baseline",
+  "value": 0.1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps with code from owner #10",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "n_owners",
+  "value": 48,
+  "unit": "count",
+  "n": null,
+  "description": "Distinct parent companies",
+  "source_file": "data/processed/owner_share.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_contacts_loan",
+  "value": 0.3333,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_contacts_loan",
+  "value": 4,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_contacts_bank",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_contacts_bank",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_contacts_payments",
+  "value": 0.9,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_contacts_payments",
+  "value": 9,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_contacts_investing",
+  "value": 0.5,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_contacts_investing",
+  "value": 4,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_contacts_baseline",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_contacts_baseline",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Contacts",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_sms_loan",
+  "value": 0.8333,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_sms_loan",
+  "value": 10,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_sms_bank",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_sms_bank",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_sms_payments",
+  "value": 0.8,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_sms_payments",
+  "value": 8,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_sms_investing",
+  "value": 0.625,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_sms_investing",
+  "value": 5,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_sms_baseline",
+  "value": 0,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_sms_baseline",
+  "value": 0,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting SMS",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_call_log_loan",
+  "value": 0,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_call_log_loan",
+  "value": 0,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_call_log_bank",
+  "value": 0,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_call_log_bank",
+  "value": 0,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_call_log_payments",
+  "value": 0.2,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_call_log_payments",
+  "value": 2,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_call_log_investing",
+  "value": 0,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_call_log_investing",
+  "value": 0,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_call_log_baseline",
+  "value": 0,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_call_log_baseline",
+  "value": 0,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Call log",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_precise_location_loan",
+  "value": 0.6667,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_precise_location_loan",
+  "value": 8,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_precise_location_bank",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_precise_location_bank",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_precise_location_payments",
+  "value": 1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_precise_location_payments",
+  "value": 10,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_precise_location_investing",
+  "value": 0.875,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_precise_location_investing",
+  "value": 7,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_precise_location_baseline",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_precise_location_baseline",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Precise location",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_camera_loan",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_camera_loan",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_camera_bank",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_camera_bank",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_camera_payments",
+  "value": 1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_camera_payments",
+  "value": 10,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_camera_investing",
+  "value": 1,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_camera_investing",
+  "value": 8,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_camera_baseline",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_camera_baseline",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Camera",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_microphone_loan",
+  "value": 0.6667,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_microphone_loan",
+  "value": 8,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_microphone_bank",
+  "value": 0.8333,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_microphone_bank",
+  "value": 10,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_microphone_payments",
+  "value": 0.8,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_microphone_payments",
+  "value": 8,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_microphone_investing",
+  "value": 0.875,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_microphone_investing",
+  "value": 7,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_microphone_baseline",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_microphone_baseline",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Microphone",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_storage_media_loan",
+  "value": 0.5833,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_storage_media_loan",
+  "value": 7,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_storage_media_bank",
+  "value": 0.9167,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_storage_media_bank",
+  "value": 11,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_storage_media_payments",
+  "value": 0.9,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_storage_media_payments",
+  "value": 9,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_storage_media_investing",
+  "value": 0.875,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_storage_media_investing",
+  "value": 7,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_storage_media_baseline",
+  "value": 0.6,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_storage_media_baseline",
+  "value": 6,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Storage & media",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_installed_apps_list_loan",
+  "value": 0.0833,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_installed_apps_list_loan",
+  "value": 1,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_installed_apps_list_bank",
+  "value": 0.8333,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_installed_apps_list_bank",
+  "value": 10,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_installed_apps_list_payments",
+  "value": 0.4,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_installed_apps_list_payments",
+  "value": 4,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_installed_apps_list_investing",
+  "value": 0.125,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_installed_apps_list_investing",
+  "value": 1,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_installed_apps_list_baseline",
+  "value": 0.1,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_installed_apps_list_baseline",
+  "value": 1,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Installed-apps list",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_phone_state_loan",
+  "value": 0.9167,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of loan apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_phone_state_loan",
+  "value": 11,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of loan apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_phone_state_bank",
+  "value": 1,
+  "unit": "percent",
+  "n": 12,
+  "description": "Share of bank apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_phone_state_bank",
+  "value": 12,
+  "unit": "count",
+  "n": 12,
+  "description": "Number of bank apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_phone_state_payments",
+  "value": 0.9,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of payments apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_phone_state_payments",
+  "value": 9,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of payments apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_phone_state_investing",
+  "value": 0.75,
+  "unit": "percent",
+  "n": 8,
+  "description": "Share of investing apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_phone_state_investing",
+  "value": 6,
+  "unit": "count",
+  "n": 8,
+  "description": "Number of investing apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "perm_phone_state_baseline",
+  "value": 0.2,
+  "unit": "percent",
+  "n": 10,
+  "description": "Share of baseline apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "permn_phone_state_baseline",
+  "value": 2,
+  "unit": "count",
+  "n": 10,
+  "description": "Number of baseline apps requesting Phone state",
+  "source_file": "data/processed/permission_prevalence.json",
+  "computed_by": "pipeline/analysis/metrics.py"
+ },
+ {
+  "id": "twin_groups",
+  "value": 1,
+  "unit": "count",
+  "n": 52,
+  "description": "Groups of SDK twins",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "twin_apps",
+  "value": 2,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps that belong to an SDK-twin group",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "twin1_size",
+  "value": 2,
+  "unit": "count",
+  "n": null,
+  "description": "Apps in twin group 1",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "twin1_developers",
+  "value": 2,
+  "unit": "count",
+  "n": null,
+  "description": "Distinct developers in twin group 1",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "twin1_shared",
+  "value": 30,
+  "unit": "trackers",
+  "n": null,
+  "description": "Trackers shared by every app in twin group 1",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "twin1_ads",
+  "value": 16,
+  "unit": "trackers",
+  "n": null,
+  "description": "Shared trackers in twin group 1 that Exodus classes as advertisement",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/claims.py"
+ },
+ {
+  "id": "twin1_names",
+  "value": "HideU, Public",
+  "unit": "apps",
+  "n": null,
+  "description": "Apps in twin group 1",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "max_jaccard_loan_pairs",
+  "value": 0.667,
+  "unit": "percent",
+  "n": null,
+  "description": "Highest tracker-set overlap (Jaccard) between any two loan apps",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "top_pair",
+  "value": "Google CrashLytics + Google Firebase Analytics",
+  "unit": "pair",
+  "n": null,
+  "description": "Most common tracker pair",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ },
+ {
+  "id": "top_pair_apps",
+  "value": 40,
+  "unit": "count",
+  "n": 52,
+  "description": "Apps containing the top pair",
+  "source_file": "data/processed/network.json",
+  "computed_by": "pipeline/analysis/network.py"
+ }
+]

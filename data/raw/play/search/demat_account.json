@@ -1,0 +1,118 @@
+[
+ {
+  "appId": "com.msf.angelmobile",
+  "title": "Angel One: Stocks, Mutual Fund"
+ },
+ {
+  "appId": "com.nextbillion.groww",
+  "title": "Groww Stocks, Mutual Fund, IPO"
+ },
+ {
+  "appId": "com.mastertrust.agnik",
+  "title": "Agnik: Demat, Trading & Stocks"
+ },
+ {
+  "appId": "com.kotak.neo",
+  "title": "Kotak Neo: Stock Trading App"
+ },
+ {
+  "appId": "com.choiceequitybroking.jiffy",
+  "title": "FinX - Demat, Stock, FnO & IPO"
+ },
+ {
+  "appId": "com.msf.bfsltrade",
+  "title": "Bajaj Broking: Demat & Trading"
+ },
+ {
+  "appId": "in.upstox.app",
+  "title": "Upstox Stocks IPO Mutual Funds"
+ },
+ {
+  "appId": "com.mosl.mobile",
+  "title": "MO RIISE: Stocks, IPO & Demat"
+ },
+ {
+  "appId": "com.cloudtradetech.sky",
+  "title": "HDFC SKY: Demat Stocks IPO MF"
+ },
+ {
+  "appId": "com.rs.mirae",
+  "title": "mStock: Demat & Stock Trading"
+ },
+ {
+  "appId": "com.smc.ace",
+  "title": "SMC Ace: Demat, Stocks & IPO"
+ },
+ {
+  "appId": "com.indiainfoline",
+  "title": "IIFL : Stocks, Demat & IPOs"
+ },
+ {
+  "appId": "com.torus.digital",
+  "title": "Torus: Banking, Trading, Demat"
+ },
+ {
+  "appId": "com.msf.blinktrade",
+  "title": "blinkX-Stocks, IPO & Demat App"
+ },
+ {
+  "appId": "com.codifi.goodwill",
+  "title": "GIGAPRO:Stocks & Demat Account"
+ },
+ {
+  "appId": "com.zerodha.kite3",
+  "title": "Zerodha Kite - Trade & Invest"
+ },
+ {
+  "appId": "com.msf.sbicap.securities",
+  "title": "SBI Securities: Stocks & SIP"
+ },
+ {
+  "appId": "com.hsl.investright",
+  "title": "HDFC Securities InvestRight"
+ },
+ {
+  "appId": "com.tradingapp.shareindia",
+  "title": "Share India: Demat,Stocks,IPO"
+ },
+ {
+  "appId": "com.dhan.live",
+  "title": "Dhan: Stock Market Trading App"
+ },
+ {
+  "appId": "com.fivepaisa.tradebetter",
+  "title": "5paisa Alpha: Stocks, SIP, IPO"
+ },
+ {
+  "appId": "com.fyers.trader",
+  "title": "FYERS: Stocks & Option Trading"
+ },
+ {
+  "appId": "com.icicidirect.idirectsuper",
+  "title": "ICICI Direct-Stocks F&O MF IPO"
+ },
+ {
+  "appId": "in.indwealth",
+  "title": "INDmoney: US Stocks, F&O, IPO"
+ },
+ {
+  "appId": "com.ysl.omni",
+  "title": "OMNI: Demat, Stocks, ETF, IPO"
+ },
+ {
+  "appId": "rs.webrest.ar",
+  "title": "AR Trade Mobi: Demat & Stocks"
+ },
+ {
+  "appId": "com.paytmmoney",
+  "title": "Paytm Money Stocks, MF, IPO"
+ },
+ {
+  "appId": "com.indmoney.indstocks",
+  "title": "Flash Trading App by INDstocks"
+ },
+ {
+  "appId": "com.wave.findoc",
+  "title": "StockZ: Stock Trading App"
+ }
+]

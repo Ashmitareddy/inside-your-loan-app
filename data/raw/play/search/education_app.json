@@ -1,0 +1,122 @@
+[
+ {
+  "appId": "com.educate.theteachingapp",
+  "title": "Educate - Online Classroom App"
+ },
+ {
+  "appId": "com.google.android.apps.classroom",
+  "title": "Google Classroom"
+ },
+ {
+  "appId": "com.deepakkumar.PunjabEducare",
+  "title": "Punjab Educare"
+ },
+ {
+  "appId": "com.udemy.android",
+  "title": "Udemy - Online Courses"
+ },
+ {
+  "appId": "com.duolingo",
+  "title": "Duolingo: Learn Languages"
+ },
+ {
+  "appId": "in.gov.diksha.app",
+  "title": "DIKSHA - for School Education"
+ },
+ {
+  "appId": "com.vedantu.app",
+  "title": "Vedantu | JEE-NEET, Class 1-12"
+ },
+ {
+  "appId": "org.khanacademy.android",
+  "title": "Khan Academy"
+ },
+ {
+  "appId": "com.alison.mobile.flutter",
+  "title": "Alison: Online Courses App"
+ },
+ {
+  "appId": "com.byjus.thelearningapp",
+  "title": "BYJU'S – The Learning App"
+ },
+ {
+  "appId": "org.coursera.android",
+  "title": "Coursera: Grow your career"
+ },
+ {
+  "appId": "com.rvappstudios.baby.toddler.kids.games.learning.activity",
+  "title": "Kids Games: For Toddlers 3-5"
+ },
+ {
+  "appId": "org.khankids.android",
+  "title": "Khan Academy Kids"
+ },
+ {
+  "appId": "xyz.penpencil.physicswala",
+  "title": "PW - India's Learning Platform"
+ },
+ {
+  "appId": "com.ulesson",
+  "title": "uLesson Educational App"
+ },
+ {
+  "appId": "com.edurev",
+  "title": "EduRev Exam Preparation App"
+ },
+ {
+  "appId": "com.edurev.class3",
+  "title": "Class 3 CBSE NCERT & Maths App"
+ },
+ {
+  "appId": "com.classdojo.android",
+  "title": "ClassDojo"
+ },
+ {
+  "appId": "com.expentor.educianapp",
+  "title": "School Management App-Educian"
+ },
+ {
+  "appId": "no.mobitroll.kahoot.android",
+  "title": "Kahoot! Play & Create Quizzes"
+ },
+ {
+  "appId": "com.moodle.moodlemobile",
+  "title": "Moodle"
+ },
+ {
+  "appId": "com.aofl.abcmouse",
+  "title": "ABCmouse: Kids Learning Games"
+ },
+ {
+  "appId": "com.getmimo",
+  "title": "Mimo: Learn Python Coding & AI"
+ },
+ {
+  "appId": "com.solocode.anton",
+  "title": "ANTON: School Learning"
+ },
+ {
+  "appId": "us.nobarriers.elsa",
+  "title": "ELSA Speak: English Learning"
+ },
+ {
+  "appId": "com.wonder",
+  "title": "Elevate - Brain Training Games"
+ },
+ {
+  "appId": "com.microblink.photomath",
+  "title": "Photomath"
+ },
+ {
+  "appId": "com.prodigygame.prodigy",
+  "title": "Prodigy Math: Kids Game"
+ },
+ {
+  "appId": "co.edvin.yisok",
+  "title": "Education First"
+ },
+ {
+  "appId": "org.edx.mobile",
+  "title": "edX online learning"
+ }
+]

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <style>
+    .d{font-family:'Newsreader',Georgia,serif;font-weight:600;fill:#F2EDE4}
+    .m{font-family:'JetBrains Mono',monospace;fill:#F5A524;letter-spacing:.14em}
+    .s{font-family:'Instrument Sans',sans-serif;fill:#F2EDE4}
+  </style>
+  <rect width="1200" height="630" fill="#121417"/>
+  <g opacity=".07" stroke="#F2EDE4">
+    <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M0 360H1200M0 420H1200M0 480H1200M0 540H1200M0 600H1200"/>
+  </g>
+  <text x="72" y="120" class="m" font-size="22">AN X-RAY OF INDIA’S FINANCE APPS</text>
+  <text x="72" y="235" class="d" font-size="88">What’s inside</text>
+  <text x="72" y="335" class="d" font-size="88">your loan app?</text>
+  <text x="72" y="420" class="s" font-size="30">Tracker code and phone permissions in loan, bank,</text>
+  <text x="72" y="462" class="s" font-size="30">UPI and investing apps, compared.</text>
+  <text x="72" y="560" class="m" font-size="18">DATA: EXODUS PRIVACY · RBI · ANDROID DOCS</text>
+  <g transform="translate(860 70)">
+    <rect x="0" y="0" width="250" height="490" rx="36" fill="none" stroke="#F2EDE4" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 7"/>
+    <rect x="95" y="18" width="60" height="8" rx="4" fill="#F2EDE4" opacity=".4"/>
+    <g fill="#121417" stroke="#F5A524" stroke-width="2">
+      <rect x="28" y="70" width="88" height="46"/><rect x="134" y="70" width="88" height="46"/>
+      <rect x="28" y="134" width="88" height="46"/><rect x="134" y="134" width="88" height="46"/>
+      <rect x="28" y="198" width="88" height="46"/><rect x="134" y="198" width="88" height="46" stroke="#E5484D"/>
+      <rect x="28" y="262" width="88" height="46" stroke="#E5484D"/><rect x="134" y="262" width="88" height="46"/>
+      <rect x="28" y="326" width="88" height="46"/><rect x="134" y="326" width="88" height="46" stroke="#3F7D58"/>
+    </g>
+  </g>
+</svg>

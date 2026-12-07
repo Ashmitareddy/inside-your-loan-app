@@ -1,0 +1,122 @@
+[
+ {
+  "appId": "billhub.app",
+  "title": "BillHub: Recharge App"
+ },
+ {
+  "appId": "com.FreeRechargeApp",
+  "title": "Mobile Recharge Commission App"
+ },
+ {
+  "appId": "com.paybyapis",
+  "title": "EG Payment - Recharge Cashback"
+ },
+ {
+  "appId": "com.freecharge.android",
+  "title": "Freecharge UPI & Bill Payments"
+ },
+ {
+  "appId": "com.cheq.retail",
+  "title": "CheQ: Bills, Credit Card & UPI"
+ },
+ {
+  "appId": "com.myairtelapp",
+  "title": "Airtel: Recharge, Bank & Loans"
+ },
+ {
+  "appId": "com.hdfcbank.payzapp",
+  "title": "PayZapp UPI Wallet, Pixel Card"
+ },
+ {
+  "appId": "com.mventus.selfcare.activity",
+  "title": "Vi: Recharge & Payments"
+ },
+ {
+  "appId": "net.one97.paytm",
+  "title": "Paytm: Secure UPI Payments"
+ },
+ {
+  "appId": "com.sellback.onlyrechargeapp",
+  "title": "Only Recharge & Bill Payment"
+ },
+ {
+  "appId": "com.innopay.payment.user",
+  "title": "Innopay: Recharge & Bills"
+ },
+ {
+  "appId": "com.one.pyatoz.in",
+  "title": "PYATOZ Recharge & Bills"
+ },
+ {
+  "appId": "com.bhaaratbyte.rechup",
+  "title": "RechUP Pay: Recharge & Deals"
+ },
+ {
+  "appId": "com.sgs.paybaxapp",
+  "title": "Paybax - Recharge & Bills"
+ },
+ {
+  "appId": "com.sgs.easyonpayapp",
+  "title": "Easy On Pay - Recharge & Bills"
+ },
+ {
+  "appId": "com.rechargezy",
+  "title": "SimbaPe: Recharge Cashback App"
+ },
+ {
+  "appId": "com.recharge.app.prod",
+  "title": "Recharge.com: Prepaid topup"
+ },
+ {
+  "appId": "com.phonepe.app",
+  "title": "PhonePe UPI, Personal Loan App"
+ },
+ {
+  "appId": "com.truepay",
+  "title": "TruePay: Recharge Cashback App"
+ },
+ {
+  "appId": "com.naviapp",
+  "title": "Navi: UPI, Payments, Insurance"
+ },
+ {
+  "appId": "com.mobilerecharge.ui",
+  "title": "MobileRecharge - Mobile TopUp"
+ },
+ {
+  "appId": "com.zuelpay",
+  "title": "ZuelPay - Recharge & Bill Pay"
+ },
+ {
+  "appId": "com.google.android.apps.nbu.paisa.user",
+  "title": "Google Pay: Secure UPI payment"
+ },
+ {
+  "appId": "billsewa.app",
+  "title": "Direct Bill Recharge App"
+ },
+ {
+  "appId": "in.org.npci.upiapp",
+  "title": "BHIM Bharat's Own Payments App"
+ },
+ {
+  "appId": "com.mobikwik_new",
+  "title": "MobiKwik: Loans, UPI & Wallet"
+ },
+ {
+  "appId": "com.mpay.recharge",
+  "title": "MaddoxPay: Recharge & Bill Pay"
+ },
+ {
+  "appId": "money.super.payments",
+  "title": "super.money - UPI by Flipkart"
+ },
+ {
+  "appId": "com.inditab.inditab",
+  "title": "EaseMyDeal: Credit Card, Loans"
+ },
+ {
+  "appId": "com.exikartapp",
+  "title": "Exikart - Bill Payment"
+ }
+]

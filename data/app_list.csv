@@ -1,0 +1,65 @@
+package_id,app_name,category,developer,installs_bucket,play_rating,selection_reason,date_selected
+org.altruist.BajajExperia,"Bajaj Finance: EMI, Loan & UPI",loan,Bajaj Finance Limited,"100,000,000+",4.73,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.kreditbee.android,"KreditBee: Personal Loans, UPI",loan,Krazybee Services Limited,"100,000,000+",4.6,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.mobikwik_new,"MobiKwik: Loans, UPI & Wallet",loan,One MobiKwik Systems Limited,"100,000,000+",4.42,largest install bucket in pool (search term: 'personal loan'),2026-12-07
+com.fastbanking,Kissht: Instant Personal Loans,loan,OnEMI Technology Solutions Limited.,"50,000,000+",4.86,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.balancehero.truebalance,True Balance - Loan App & UPI,loan,True Balance - Balance Hero,"50,000,000+",4.65,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.branch_international.branch.branch_demo_android,Branch Instant Personal Loan,loan,Branch International Financial Services Pvt Ltd,"50,000,000+",4.61,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.ideopay.user,RING by Kissht: Personal Loan,loan,OnEMI Technology Solutions Limited,"50,000,000+",4.84,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.mpokket.app,mPokket: Instant Loan App,loan,Maybright Ventures Private Limited,"50,000,000+",4.59,largest install bucket in pool (search term: 'loan app'),2026-12-07
+in.hanafintech,PayRupik Instant Personal Loan,loan,Sayyam Investments Pvt Ltd,"10,000,000+",4.5,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.pocketly,Pocketly Instant Personal Loan,loan,Speel Finance Company Private Limited,"10,000,000+",4.56,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.innofinsolutions.instamoney,Instant Loan App - InstaMoney,loan,ROCTOGEN SERVICES PRIVATE LIMITED,"10,000,000+",4.51,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.rupeeredee.app,RupeeRedee - Personal Loan App,loan,Moneymitra IT Solution Private limited,"10,000,000+",4.58,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+in.rebase.app,Olyv: Loans & Credit Score,loan,Olyv (Formerly SmartCoin),"10,000,000+",4.79,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.earlysalary.android,Fibe: Instant Personal Loan,loan,Social Worth Technologies Limited,"10,000,000+",4.57,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.citrus.citruspay,LazyPay: Loan App & Pay Later,loan,PayU Finance (India) Private Limited,"10,000,000+",4.59,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+app.oolka.com,Oolka AI: Credit Score & Loans,loan,Oolka,"10,000,000+",4.84,seeded random draw from smaller half of pool (search term: 'loan app'),2026-12-07
+money.gocredit.ai,GoCredit Instant Personal Loan,loan,GoCredit AI Powered Credit App,"5,000,000+",4.54,seeded random draw from smaller half of pool (search term: 'instant loan'),2026-12-07
+com.ltfs.d2c,L&T Finance : PLANET Loan App,loan,L&T Finance,"10,000,000+",4.71,seeded random draw from smaller half of pool (search term: 'instant loan'),2026-12-07
+in.loanfront.android,LoanFront - Personal Loan App,loan,Vaibhav Vyapaar Limited,"10,000,000+",4.26,seeded random draw from smaller half of pool (search term: 'instant loan'),2026-12-07
+com.incred.customer,Instant Personal Loan : InCred,loan,Incred Financial Services Limited,"5,000,000+",4.58,seeded random draw from smaller half of pool (search term: 'instant loan'),2026-12-07
+com.iexceed.appzillon.ippbMB,IPPB Mobile Banking,bank,India Post Payments Bank Ltd,"100,000,000+",4.04,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.sbi.lotusintouch,"YONO SBI: Banking, UPI & Pay",bank,State Bank of India,"100,000,000+",4.19,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.axis.mobile,"Axis Mobile: Pay, Invest & UPI",bank,Axis Bank Ltd.,"50,000,000+",4.79,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.bankofbaroda.mconnect,bob World:Banking & Experience,bank,Bank of Baroda,"50,000,000+",4.27,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.canarabank.mobility,Canara ai1- Mobile Banking App,bank,CANARA BANK,"50,000,000+",4.41,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge,Kotak Bank: 811 Mobile App,bank,Kotak Mahindra Bank Ltd.,"50,000,000+",4.7,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.freecharge.android,Freecharge UPI & Bill Payments,bank,FreechargeBiz - An Axis Bank Subsidiary,"50,000,000+",4.26,largest install bucket in pool (search term: 'UPI'),2026-12-07
+com.infrasoft.uboi,Union ease - Mobile Banking,bank,Union Bank of India,"50,000,000+",3.82,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.csam.icici.bank.imobile,"iMobile: Loan, Cards & Banking",bank,ICICI Bank Ltd.,"50,000,000+",4.6,largest install bucket in pool (search term: 'personal loan'),2026-12-07
+com.ausmallfinancebank.amb,AU 0101: Mobile Banking App,bank,AU Small Finance Bank Limited,"10,000,000+",4.72,largest install bucket in pool (search term: 'bank'),2026-12-07
+com.boi.ua.android,BOI Mobile,bank,Bank of India Official,"10,000,000+",3.67,largest install bucket in pool (search term: 'mobile banking'),2026-12-07
+com.hdfcbank.payzapp,"PayZapp UPI Wallet, Pixel Card",bank,HDFC Bank Limited,"10,000,000+",4.53,largest install bucket in pool (search term: 'UPI'),2026-12-07
+com.google.android.apps.nbu.paisa.user,Google Pay: Secure UPI payment,payments,Google LLC,"1,000,000,000+",4.63,largest install bucket in pool (search term: 'mobile banking'),2026-12-07
+com.phonepe.app,"PhonePe UPI, Personal Loan App",payments,PhonePe,"1,000,000,000+",4.43,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+net.one97.paytm,Paytm: Secure UPI Payments,payments,Paytm - One97 Communications Ltd.,"500,000,000+",4.7,largest install bucket in pool (search term: 'UPI'),2026-12-07
+com.myairtelapp,"Airtel: Recharge, Bank & Loans",payments,Airtel,"500,000,000+",4.05,largest install bucket in pool (search term: 'loan app'),2026-12-07
+com.whizdm.moneyview.loans,"Moneyview: UPI, Personal Loans",payments,Moneyview,"100,000,000+",4.78,largest install bucket in pool (search term: 'instant loan'),2026-12-07
+com.naviapp,"Navi: UPI, Payments, Insurance",payments,Navi,"100,000,000+",4.53,largest install bucket in pool (search term: 'loan app'),2026-12-07
+in.org.npci.upiapp,BHIM Bharat's Own Payments App,payments,National Payments Corporation of India (NPCI),"100,000,000+",4.44,largest install bucket in pool (search term: 'mobile banking'),2026-12-07
+com.phonepe.app.business,"PhonePe Business UPI, Loan App",payments,PhonePe,"100,000,000+",3.96,largest install bucket in pool (search term: 'loan app'),2026-12-07
+money.super.payments,super.money - UPI by Flipkart,payments,Super.money,"50,000,000+",4.5,largest install bucket in pool (search term: 'UPI'),2026-12-07
+com.fampay.in,FamApp by Trio: UPI & Card,payments,Tri O Tech Solutions Pvt Ltd,"50,000,000+",4.51,largest install bucket in pool (search term: 'UPI'),2026-12-07
+com.msf.angelmobile,"Angel One: Stocks, Mutual Fund",investing,"Angel One - Stock Market, Demat Account & IPO","100,000,000+",4.41,largest install bucket in pool (search term: 'stock trading app'),2026-12-07
+com.nextbillion.groww,"Groww Stocks, Mutual Fund, IPO",investing,Billionbrains Garage Ventures Limited,"100,000,000+",4.79,largest install bucket in pool (search term: 'stock trading app'),2026-12-07
+in.upstox.app,Upstox Stocks IPO Mutual Funds,investing,Upstox - Stock Market Trading & Demat Account App,"50,000,000+",4.34,largest install bucket in pool (search term: 'stock trading app'),2026-12-07
+com.dhan.live,Dhan: Stock Market Trading App,investing,RAISE FINTECH VENTURES PRIVATE LIMITED,"10,000,000+",4.58,largest install bucket in pool (search term: 'stock trading app'),2026-12-07
+com.kotak.neo,Kotak Neo: Stock Trading App,investing,"Kotak NEO: Stocks, F&O, Demat, Mutual Funds","10,000,000+",4.51,largest install bucket in pool (search term: 'stock trading app'),2026-12-07
+com.smartspends,"ET Money Mutual Fund, SIF, SIP",investing,"ET Money: AMFI, SEBI Registered Investment Advisor","10,000,000+",4.43,largest install bucket in pool (search term: 'mutual fund app'),2026-12-07
+com.mosl.mobile,"MO RIISE: Stocks, IPO & Demat",investing,"Motilal Oswal - Stock Market, Demat Account & IPO","10,000,000+",3.98,largest install bucket in pool (search term: 'demat account'),2026-12-07
+com.cloudtradetech.sky,HDFC SKY: Demat Stocks IPO MF,investing,HDFC SEC: Share Market Trading & Demat Account App,"10,000,000+",4.47,largest install bucket in pool (search term: 'demat account'),2026-12-07
+com.google.android.apps.magazines,Google News - Daily Headlines,baseline,Google LLC,"1,000,000,000+",3.83,top 2 by installs for this term (search term: 'news'),2026-12-07
+com.cardfeed.video_public,Public - Indian Local Videos,baseline,Public app,"100,000,000+",4.23,top 2 by installs for this term (search term: 'news'),2026-12-07
+de.wetteronline.wetterapp,Weather & Radar Forecast,baseline,WetterOnline,"100,000,000+",4.4,top 2 by installs for this term (search term: 'weather'),2026-12-07
+com.inmobi.weather,Weather,baseline,OneLouder Apps,"100,000,000+",4.54,top 2 by installs for this term (search term: 'weather'),2026-12-07
+com.google.android.calculator,Calculator,baseline,Google LLC,"1,000,000,000+",4.11,top 2 by installs for this term (search term: 'calculator'),2026-12-07
+com.calculator.hideu,HideU: Calculator Lock,baseline,Smart Utils Dev Team,"100,000,000+",4.17,top 2 by installs for this term (search term: 'calculator'),2026-12-07
+com.duolingo,Duolingo: Learn Languages,baseline,Duolingo,"1,000,000,000+",4.6,top 2 by installs for this term (search term: 'education app'),2026-12-07
+com.google.android.apps.classroom,Google Classroom,baseline,Google LLC,"100,000,000+",4.07,top 2 by installs for this term (search term: 'education app'),2026-12-07
+com.google.android.apps.docs,Google Drive,baseline,Google LLC,"10,000,000,000+",4.18,top 2 by installs for this term (search term: 'file manager'),2026-12-07
+com.google.android.apps.nbu.files,Files by Google,baseline,Google LLC,"5,000,000,000+",4.25,top 2 by installs for this term (search term: 'file manager'),2026-12-07
+co.tslc.cashe.android,CASHe: Quick Personal Loan App,loan,CASHe: Instant Personal Loan App,"10,000,000+",4.36,replacement for com.balancehero.truebalance (no Exodus report): next largest in pool with a report,2026-12-07
+com.kotak.bank.mobile,Kotak Bank,bank,Kotak Mahindra Bank Ltd.,"10,000,000+",4.65,replacement for com.boi.ua.android (no Exodus report): next largest in pool with a report,2026-12-07
+com.hdfcbank.android.now,HDFC Bank App: Banking & Cards,bank,HDFC BANK,"10,000,000+",4.54,replacement for com.hdfcbank.payzapp (no Exodus report): next largest in pool with a report,2026-12-07
+com.tatadigital.tcp,"Tata Neu: UPI, Cards, Rewards",payments,Tata Digital Private Limited,"50,000,000+",4.11,replacement for money.super.payments (no Exodus report): next largest in pool with a report,2026-12-07

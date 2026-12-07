@@ -1,0 +1,110 @@
+[
+ {
+  "appId": "com.idfcfirstbank.optimus",
+  "title": "IDFC FIRST Bank: MobileBanking"
+ },
+ {
+  "appId": "com.axis.mobile",
+  "title": "Axis Mobile: Pay, Invest & UPI"
+ },
+ {
+  "appId": "com.iexceed.appzillon.ippbMB",
+  "title": "IPPB Mobile Banking"
+ },
+ {
+  "appId": "com.bankofbaroda.mconnect",
+  "title": "bob World:Banking & Experience"
+ },
+ {
+  "appId": "com.infonow.bofa",
+  "title": "Bank of America Mobile Banking"
+ },
+ {
+  "appId": "com.ausmallfinancebank.amb",
+  "title": "AU 0101: Mobile Banking App"
+ },
+ {
+  "appId": "com.csam.icici.bank.imobile",
+  "title": "iMobile: Loan, Cards & Banking"
+ },
+ {
+  "appId": "com.sbg.mobile.phone",
+  "title": "Standard Bank / Stanbic Bank"
+ },
+ {
+  "appId": "com.Version1",
+  "title": "PNB ONE"
+ },
+ {
+  "appId": "com.canarabank.mobility",
+  "title": "Canara ai1- Mobile Banking App"
+ },
+ {
+  "appId": "com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+  "title": "Kotak Bank: 811 Mobile App"
+ },
+ {
+  "appId": "id.co.bankbkemobile.digitalbank",
+  "title": "SeaBank"
+ },
+ {
+  "appId": "com.kotak.bank.mobile",
+  "title": "Kotak Bank"
+ },
+ {
+  "appId": "com.sbi.lotusintouch",
+  "title": "YONO SBI: Banking, UPI & Pay"
+ },
+ {
+  "appId": "com.lydia",
+  "title": "Sumeria — Banking Account AI"
+ },
+ {
+  "appId": "com.hdfcbank.android.now",
+  "title": "HDFC Bank App: Banking & Cards"
+ },
+ {
+  "appId": "com.iexceed.ib.digitalbankingprod",
+  "title": "IndSMART IndianBank Mobile App"
+ },
+ {
+  "appId": "com.indusind.indie",
+  "title": "IndusInd Bank: Savings A/C, FD"
+ },
+ {
+  "appId": "com.fedmobile",
+  "title": "Federal Bank - FedMobile"
+ },
+ {
+  "appId": "com.myairtelapp",
+  "title": "Airtel: Recharge, Bank & Loans"
+ },
+ {
+  "appId": "team.opay.pay",
+  "title": "OPay"
+ },
+ {
+  "appId": "com.itau",
+  "title": "Banco Itaú: Conta, Cartão e +"
+ },
+ {
+  "appId": "com.infrasoft.uboi",
+  "title": "Union ease - Mobile Banking"
+ },
+ {
+  "appId": "com.nsdlpb.jiffy",
+  "title": "NSDL Jiffy: Zero Balance A/C"
+ },
+ {
+  "appId": "com.iob.iobconnect",
+  "title": "IOB Connect - Mobile Banking"
+ },
+ {
+  "appId": "br.gov.caixa.fgts.trabalhador",
+  "title": "FGTS"
+ },
+ {
+  "appId": "indwin.c3.shareapp",
+  "title": "slice: UPI credit card & bank"
+ }
+]

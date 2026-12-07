@@ -1,0 +1,714 @@
+
+<!doctype html>
+
+<html lang="en">
+
+  <head>
+    
+    <link rel="stylesheet" href="/static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/css/exodus.css">
+    <link rel="shortcut icon" href="/static/img/favicon.ico">
+
+    <script src="/static/js/jquery.min.js"></script>
+    <script src="/static/js/popper.min.js"></script>
+    <script src="/static/js/bootstrap.min.js"></script>
+    <script src="/static/js/handlebars.min.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="εxodus">
+    <meta  property="og:image" content="http://reports.exodus-privacy.eu.org/static/img/logo_purple_without_text.png">
+    
+  
+    <meta property="og:description" content="Known trackers, permissions and informations about this specific version of this application">
+    <meta name="description" content="Known trackers, permissions and informations about this specific version of this application">
+    <meta property="og:title" content="Report for com.fastbanking 2.2.1">
+    <title>Report for com.fastbanking 2.2.1 - εxodus</title>
+  
+
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top mb-4">
+      <div class="container">
+        <a class="navbar-brand" data-toggle="tooltip" title="εxodus v1.33.0" href="/en/">
+          <img src="/static/img/logo_purple_small.png" width="40" height="40" class="d-inline-block align-top"
+               alt="Exodus logo: white epsilon in a purple circle">
+          <span class="h2">εxodus</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          
+          
+          
+          
+          
+          <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <li class="nav-item mr-xl-3 ml-xl-3 mr-lg-2 ml-lg-2 ">
+              <a class="nav-link " href="/en/">Home</a>
+            </li>
+            <li class="nav-item mr-xl-3 ml-xl-3 mr-lg-2 ml-lg-2 ">
+              <a class="nav-link " href="/en/reports/">Reports</a>
+            </li>
+            <li class="nav-item mr-xl-3 ml-xl-3 mr-lg-2 ml-lg-2 ">
+              <a class="nav-link " href="/en/trackers/">Trackers</a>
+            </li>
+            <li class="nav-item mr-xl-3 ml-xl-3 mr-lg-2 ml-lg-2 ">
+              <a class="nav-link " href="/en/info/understand/">Better understand</a>
+            </li>
+            <li class="nav-item mr-xl-3 ml-xl-3 mr-lg-2 ml-lg-2 ">
+              <a class="nav-link " href="/en/info/organization/">The organization</a>
+            </li>
+            
+          </ul>
+          <form class="form-inline my-2 my-lg-0" action="/i18n/setlang/" method="post">
+            <img class="mr-3 mr-lg-2 mr-xl-3" alt="language selector" src="/static/img/langue.svg" alt="Select language">
+            <input type="hidden" name="csrfmiddlewaretoken" value="tEStmslGUhEvAFeBDXtZVJh96mGlUEI82uej3v0srxPGm08748BiCk0wHXehGYNZ">
+            
+              <input name="next" type="hidden" value="/reports/com.fastbanking/latest/">
+            
+            <select class="custom-select custom-select-sm" name="language"
+                    onchange='if(this.value !=  "en") { this.form.submit(); }'>
+              
+              
+              
+              
+                <option value="cs" >
+                  česky
+                </option>
+              
+                <option value="de" >
+                  Deutsch
+                </option>
+              
+                <option value="el" >
+                  Ελληνικά
+                </option>
+              
+                <option value="en" selected>
+                  English
+                </option>
+              
+                <option value="es" >
+                  español
+                </option>
+              
+                <option value="et" >
+                  eesti
+                </option>
+              
+                <option value="fr" >
+                  français
+                </option>
+              
+                <option value="id" >
+                  Bahasa Indonesia
+                </option>
+              
+                <option value="it" >
+                  italiano
+                </option>
+              
+                <option value="ja" >
+                  日本語
+                </option>
+              
+                <option value="nl" >
+                  Nederlands
+                </option>
+              
+                <option value="no" >
+                  norsk
+                </option>
+              
+                <option value="pl" >
+                  polski
+                </option>
+              
+                <option value="pt" >
+                  Português
+                </option>
+              
+                <option value="pt-br" >
+                  Português Brasileiro
+                </option>
+              
+                <option value="ro" >
+                  Română
+                </option>
+              
+                <option value="ru" >
+                  Русский
+                </option>
+              
+                <option value="sv" >
+                  svenska
+                </option>
+              
+                <option value="tr" >
+                  Türkçe
+                </option>
+              
+                <option value="uk" >
+                  Українська
+                </option>
+              
+                <option value="zh-hans" >
+                  简体中文
+                </option>
+              
+            </select>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      
+  
+  
+    
+
+    <div class="row justify-content-sm-center">
+      <div class="col-xl-2 col-lg-2 col-md-8 col-12 text-lg-left text-center mb-4">
+        <img src="/en/reports/274305/icon/" class="rounded" width="115" height="115" alt="com.fastbanking logo">
+      </div>
+      <div class="col-xl-6 col-lg-6 col-md-8 col-12 text-center text-lg-left my-auto mb-4">
+        <h1 class="main-title">
+          Kissht
+        </h1>
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center">
+      <div class="col-md-8 col-lg-4 col-12 mb-4">
+        <h3>
+          <a href="#trackers" class="section-link">
+            <span class="badge badge-pill badge-danger reports">12</span>
+            <b>trackers</b>
+          </a>
+        </h3>
+      </div>
+      <div class="col-md-8 col-lg-4 col-12 mb-4">
+        <h3>
+          <a href="#permissions" class="section-link">
+            <span class="badge badge-pill badge-danger reports">23</span>
+            <b>permissions</b>
+          </a>
+        </h3>
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center mb-5">
+      <div class="col-md-8 col-12">
+        
+          Version 2.2.1 -
+          <a href="/reports/search/com.fastbanking">see other versions</a>
+          <br>
+        
+        
+          Source:
+          
+            Google Play
+          
+          <br>
+        
+        
+        
+        <span class="text-muted">
+          Report created on July 27, 2022, 1:52 p.m.
+          
+            and updated on July 17, 2024, 2:39 a.m.
+          
+        </span>
+      </div>
+      
+      <div class="col-md-8 col-12 text-right mt-2">
+        
+          <a class="link main-link" target="_blank" rel="noreferrer" href="https://play.google.com/store/apps/details?id=com.fastbanking">See on Google Play</a>
+        
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center mb-5">
+      <div class="col-md-8 col-12">
+        <a class="anchor" id="trackers"></a>
+        <h3>
+          <span class="badge badge-pill badge-danger reports">12</span>
+          <b>trackers</b>
+        </h3>
+      </div>
+      <div class="col-md-8 col-12">
+        
+          <p>
+            We have found <b>code signature</b> of the following trackers in the application:
+          </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/12/">AppsFlyer</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">analytics</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/207/">Bugsnag</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">crash reporting</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/174/">CleverTap</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">analytics</span>
+              
+                <span class="badge badge-pill badge-outline-primary">profiling</span>
+              
+                <span class="badge badge-pill badge-outline-primary">location</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/66/">Facebook Analytics</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">analytics</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/67/">Facebook Login</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">identification</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/70/">Facebook Share</a></p>
+            <p>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/312/">Google AdMob</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">advertisement</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/27/">Google CrashLytics</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">crash reporting</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/49/">Google Firebase Analytics</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">analytics</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/243/">Microsoft Visual Studio App Center Analytics</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">analytics</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/238/">Microsoft Visual Studio App Center Crashes</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">crash reporting</span>
+              
+            </p>
+          
+            <p class="mb-0"><a class="link black" href="/en/trackers/118/">MixPanel</a></p>
+            <p>
+              
+                <span class="badge badge-pill badge-outline-primary">analytics</span>
+              
+            </p>
+          
+        
+        A tracker is a piece of software meant to collect data about you or your usages.
+        <a href="/en/info/trackers/">Learn more...</a>
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center mb-5">
+      <div class="col-md-8 col-12">
+        <a class="anchor" id="permissions"></a>
+        <h3>
+          <span class="badge badge-pill badge-danger reports">23</span>
+          <b>permissions</b>
+        </h3>
+      </div>
+      <div class="col-md-8 col-12">
+        
+          <p>
+            We have found the following permissions in the application:
+          </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12,2C8.13,2 5,5.13 5,9c0,5.25 7,13 7,13s7,-7.75 7,-13C19,5.13 15.87,2 12,2zM7,9c0,-2.76 2.24,-5 5,-5s5,2.24 5,5c0,2.88 -2.88,7.19 -5,9.88C9.92,16.21 7,11.85 7,9z" fill="#000000"/><path d="M12,9m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" fill="#000000"/></svg>
+              
+              
+                &nbsp;<img  data-toggle="tooltip" data-placement="top" title="Protection level: dangerous|instant" src="/static/img/danger.svg" alt="Red exclamation mark">&nbsp;
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.ACCESS_COARSE_LOCATION">ACCESS_COARSE_LOCATION</span>
+              
+                <small class="d-block p-l-28px"><i>access approximate location only in the foreground</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12,2C8.13,2 5,5.13 5,9c0,5.25 7,13 7,13s7,-7.75 7,-13C19,5.13 15.87,2 12,2zM7,9c0,-2.76 2.24,-5 5,-5s5,2.24 5,5c0,2.88 -2.88,7.19 -5,9.88C9.92,16.21 7,11.85 7,9z" fill="#000000"/><path d="M12,9m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" fill="#000000"/></svg>
+              
+              
+                &nbsp;<img  data-toggle="tooltip" data-placement="top" title="Protection level: dangerous|instant" src="/static/img/danger.svg" alt="Red exclamation mark">&nbsp;
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.ACCESS_FINE_LOCATION">ACCESS_FINE_LOCATION</span>
+              
+                <small class="d-block p-l-28px"><i>access precise location only in the foreground</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.ACCESS_NETWORK_STATE">ACCESS_NETWORK_STATE</span>
+              
+                <small class="d-block p-l-28px"><i>view network connections</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.ACCESS_WIFI_STATE">ACCESS_WIFI_STATE</span>
+              
+                <small class="d-block p-l-28px"><i>view Wi-Fi connections</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M18,10.48L18,6c0,-1.1 -0.9,-2 -2,-2L4,4c-1.1,0 -2,0.9 -2,2v12c0,1.1 0.9,2 2,2h12c1.1,0 2,-0.9 2,-2v-4.48l4,3.98v-11l-4,3.98zM16,9.69L16,18L4,18L4,6h12v3.69z" fill="@android:color/white"/></svg>
+              
+              
+                &nbsp;<img  data-toggle="tooltip" data-placement="top" title="Protection level: dangerous|instant" src="/static/img/danger.svg" alt="Red exclamation mark">&nbsp;
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.CAMERA">CAMERA</span>
+              
+                <small class="d-block p-l-28px"><i>take pictures and videos</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.FOREGROUND_SERVICE">FOREGROUND_SERVICE</span>
+              
+                <small class="d-block p-l-28px"><i>run foreground service</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.INTERNET">INTERNET</span>
+              
+                <small class="d-block p-l-28px"><i>have full network access</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.LOCATION_HARDWARE">LOCATION_HARDWARE</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.NETWORK">NETWORK</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27 .67 -.36 1.02-.24 1.12 .37 2.33 .57 3.57 .57 .55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55 .45 -1 1-1h3.5c.55 0 1 .45 1 1 0 1.25 .2 2.45 .57 3.57 .11 .35 .03 .74-.25 1.02l-2.2 2.2z" fill="#000000"/></svg>
+              
+              
+                &nbsp;<img  data-toggle="tooltip" data-placement="top" title="Protection level: dangerous" src="/static/img/danger.svg" alt="Red exclamation mark">&nbsp;
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.READ_PHONE_STATE">READ_PHONE_STATE</span>
+              
+                <small class="d-block p-l-28px"><i>read phone status and identity</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M20,2H4C2.9,2 2,2.9 2,4v18l4.75,-4h14C21.1,18 22,17.1 22,16V4C22,2.9 21.1,2 20,2zM20,16H4V4h16V16zM9,11H7V9h2V11zM17,11h-2V9h2V11zM13,11h-2V9h2V11z" fill="#000000"/></svg>
+              
+              
+                &nbsp;<img  data-toggle="tooltip" data-placement="top" title="Protection level: dangerous" src="/static/img/danger.svg" alt="Red exclamation mark">&nbsp;
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.READ_SMS">READ_SMS</span>
+              
+                <small class="d-block p-l-28px"><i>read your text messages (SMS or MMS)</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.RECEIVE_BOOT_COMPLETED">RECEIVE_BOOT_COMPLETED</span>
+              
+                <small class="d-block p-l-28px"><i>run at startup</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.REQUEST_INSTALL_PACKAGES">REQUEST_INSTALL_PACKAGES</span>
+              
+                <small class="d-block p-l-28px"><i>request install packages</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.sec.MDM_APP_MGMT">MDM_APP_MGMT</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M16.5,3c-1.74,0 -3.41,0.81 -4.5,2.09C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.42 2,                                                 8.5c0,3.78 3.4,6.86 8.55,11.54L12,21.35l1.45,-1.32C18.6,15.36 22,12.28 22,8.5C22,                                                 5.42 19.58,3 16.5,3zM12.1,18.55l-0.1,0.1l-0.1,-0.1C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,                                                 5 7.5,5c1.54,0 3.04,0.99 3.57,2.36h1.87C13.46,5.99 14.96,5 16.5,5c2,0 3.5,1.5 3.5,3.5C20,                                                 11.39 16.86,14.24 12.1,18.55z" fill="#000000"/></svg>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.USE_BIOMETRIC">USE_BIOMETRIC</span>
+              
+                <small class="d-block p-l-28px"><i>use biometric hardware</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <?xml version="1.0" ?><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M16.5,3c-1.74,0 -3.41,0.81 -4.5,2.09C10.91,3.81 9.24,3 7.5,3C4.42,3 2,5.42 2,                                                 8.5c0,3.78 3.4,6.86 8.55,11.54L12,21.35l1.45,-1.32C18.6,15.36 22,12.28 22,8.5C22,                                                 5.42 19.58,3 16.5,3zM12.1,18.55l-0.1,0.1l-0.1,-0.1C7.14,14.24 4,11.39 4,8.5C4,6.5 5.5,                                                 5 7.5,5c1.54,0 3.04,0.99 3.57,2.36h1.87C13.46,5.99 14.96,5 16.5,5c2,0 3.5,1.5 3.5,3.5C20,                                                 11.39 16.86,14.24 12.1,18.55z" fill="#000000"/></svg>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.USE_FINGERPRINT">USE_FINGERPRINT</span>
+              
+                <small class="d-block p-l-28px"><i>use fingerprint hardware</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="android.permission.WAKE_LOCK">WAKE_LOCK</span>
+              
+                <small class="d-block p-l-28px"><i>prevent phone from sleeping</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="com.android.launcher.permission.INSTALL_SHORTCUT">INSTALL_SHORTCUT</span>
+              
+                <small class="d-block p-l-28px"><i>install shortcuts</i></small>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="com.google.android.c2dm.permission.RECEIVE">RECEIVE</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE">BIND_GET_INSTALL_REFERRER_SERVICE</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="com.google.android.gms.permission.AD_ID">AD_ID</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="com.sec.enterprise.biometric.permission.IRIS_RECOGNITION">IRIS_RECOGNITION</span>
+              
+            </p>
+          
+            <p class="text-truncate">
+              
+                <span class="p-l-28px" </span>
+              
+              
+              <span data-toggle="tooltip" data-placement="top" title="com.truecaller.permission.sdk.internal.read_account_state">read_account_state</span>
+              
+            </p>
+          
+          <p>
+            <small class="text-muted font-italic">
+              The icon &nbsp;<img src="/static/img/danger.svg" alt="Red exclamation mark">&nbsp; indicates a 'Dangerous' or 'Special' level according to <a target="_blank" rel="noreferrer" href="https://developer.android.com/guide/topics/permissions/overview">Google's protection levels</a>.
+            </small>
+          </p>
+        
+        Permissions are actions the application can do on your phone.
+        <a href="/en/info/permissions/">Learn more...</a>
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center mb-4">
+      <div class="col-md-8 col-12">
+        <h4>What's next?</h4>
+        If this application does not sufficiently respect your privacy in your opinion, some alternatives exist!
+      </div>
+    </div>
+
+    <div class="row justify-content-center mb-5">
+      <div class="col-md-3 col-6 text-center">
+        <a href="/en/info/next/" class="btn btn-primary btn-block">Read the article</a>
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center mb-5">
+      <div class="col-md-8 col-12">
+        This report lists trackers signatures found by static analysis in this APK. This is not a proof of activity of these trackers.
+        <br>
+        <br>
+        The application could contain tracker(s) we do not know yet.
+        <br>
+        If you have doubts about this report, <a href="/en/info/organization/">contact us</a>.
+      </div>
+    </div>
+
+    <div class="row justify-content-sm-center mb-4">
+      <div class="col-md-8 col-12">
+        <h4>Signed by</h4><!-- signing certificate removed before saving -->
+        
+      </div>
+      <div class="col-md-8 col-12">
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary btn-sm dropdown-toggle" id="dropdownApkFingerprint" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            See APK fingerprint
+          </button>
+          <div class="dropdown-menu" aria-labelledby="dropdownApkFingerprint">
+            <a class="dropdown-item" data-toggle="modal" href="#collapseAPKDetails" aria-expanded="false" aria-controls="collapseAPKDetails">Text</a>
+            <a class="dropdown-item" data-toggle="modal" href="#collapseAPKDetailsJSON" aria-expanded="false" aria-controls="collapseAPKDetailsJSON">JSON</a>
+          </div>
+        </div>
+        <div class="modal fade" id="collapseAPKDetails" tabindex="-1" role="dialog" aria-labelledby="collapseAPKDetails" aria-hidden="true">
+          <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title">APK fingerprint</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+              </div>
+              <div class="modal-body">
+                <ul class="list-unstyled">
+                  <li><b>APK checksum:</b> <samp>07ef0d8d9036d71249093a7e573ba7f17f2d1f69a8952f4cbbbdbb5b53f9bb68</samp></li>
+                  <li><b>Handle:</b> <samp>com.fastbanking</samp></li>
+                  <li><b>Name:</b> <samp>Kissht</samp></li>
+                  <li><b>UAID:</b> <samp>1DD1024CC603A994F17B408F9EDC6F517A2845C2</samp></li>
+                  <li><b>Version:</b> <samp>2.2.1</samp></li>
+                  <li><b>Version code:</b> <samp>221</samp></li>
+                  <li><b>Icon hash:</b> <samp>67524782827155718907659386234031931408</samp></li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="collapseAPKDetailsJSON" tabindex="-1" role="dialog" aria-labelledby="collapseAPKDetailsJSON" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title">APK fingerprint</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+              </div>
+              <div class="modal-body">
+                      <pre><code>{
+  &quot;handle&quot;: &quot;com.fastbanking&quot;,
+  &quot;uaid&quot;: &quot;1DD1024CC603A994F17B408F9EDC6F517A2845C2&quot;,
+  &quot;sha256sum&quot;: &quot;07ef0d8d9036d71249093a7e573ba7f17f2d1f69a8952f4cbbbdbb5b53f9bb68&quot;,
+  &quot;name&quot;: &quot;Kissht&quot;,
+  &quot;version&quot;: &quot;2.2.1&quot;,
+  &quot;version_code&quot;: &quot;221&quot;,
+  &quot;icon_hash&quot;: &quot;67524782827155718907659386234031931408&quot;
+}</code></pre>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+
+    </div>
+    <script>
+      $(function () {
+        $('[data-toggle="tooltip"]').tooltip()
+      })
+    </script>
+    
+    
+  </body>
+
+</html>

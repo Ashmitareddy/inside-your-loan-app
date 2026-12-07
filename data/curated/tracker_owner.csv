@@ -1,0 +1,63 @@
+tracker_name,parent_company,country,source_url,note
+Adjust,AppLovin,US,https://www.adjust.com/,Adjust GmbH (Berlin) is owned by AppLovin; site footer says 'an AppLovin company'
+Adobe Experience Cloud,Adobe,US,https://www.adobe.com/experience-cloud.html,
+AppsFlyer,AppsFlyer,IL,https://reports.exodus-privacy.eu.org/en/trackers/12/,Exodus page gives primary location Israel (Herzliya)
+Branch,Branch,US,https://branch.io/about/,"Branch Metrics, Inc."
+Bugsnag,SmartBear,US,https://www.bugsnag.com/,Bugsnag is a SmartBear product
+CleverTap,CleverTap,US,https://clevertap.com/,Founded in Mumbai; headquarters listed in California
+Dynatrace,Dynatrace,US,https://www.dynatrace.com/,
+Facebook Analytics,Meta,US,https://developers.facebook.com/docs/android,Facebook SDK for Android
+Facebook Flipper,Meta,US,https://fbflipper.com,Open-source debugging tool from Meta
+Facebook Login,Meta,US,https://developers.facebook.com/docs/android,Facebook SDK for Android
+Facebook Places,Meta,US,https://developers.facebook.com/docs/android,Facebook SDK for Android
+Facebook Share,Meta,US,https://developers.facebook.com/docs/android,Facebook SDK for Android
+Google AdMob,Google,US,https://admob.google.com,
+Google Analytics,Google,US,https://www.google.com/analytics/,
+Google CrashLytics,Google,US,https://firebase.google.com/products/crashlytics,Crashlytics is part of Google's Firebase
+Google Firebase Analytics,Google,US,https://firebase.google.com/,
+Google Tag Manager,Google,US,https://www.google.com/analytics/tag-manager/,
+IAB Open Measurement,IAB Tech Lab,US,https://iabtechlab.com/standards/open-measurement-sdk/,Industry standards body; not a company selling ads
+Microsoft Visual Studio App Center Analytics,Microsoft,US,https://appcenter.ms/,
+Microsoft Visual Studio App Center Crashes,Microsoft,US,https://appcenter.ms/,
+MixPanel,Mixpanel,US,https://mixpanel.com/,
+MoEngage,MoEngage,US,https://www.moengage.com/company/,Founded in Bengaluru; headquarters listed in San Francisco
+New Relic,New Relic,US,http://www.newrelic.com,
+"OpenTelemetry (OpenCensus, OpenTracing)",OpenTelemetry (open-source project),—,https://opentelemetry.io/,CNCF open-source project; not a company
+Sentry,Sentry,US,https://sentry.io/,
+Singular,Singular,US,https://singular.net/,
+UXCam,UXCam,US,https://uxcam.com/,
+UserExperior,UserExperior,—,https://reports.exodus-privacy.eu.org/en/trackers/435/,Company's own domain no longer serves its site; named as in the Exodus catalogue; parent and headquarters not verified
+Amazon Advertisement,Amazon,US,https://developer.amazon.com/public/apis/earn/mobile-ads/docs/quick-start,
+Amplitude,Amplitude,US,http://www.amplitude.com,
+AppLovin (MAX and SparkLabs),AppLovin,US,https://www.applovin.com/,
+Appodeal Stack,Appodeal,—,https://appodeal.com/,Appodeal mediation SDK; headquarters not verified
+Batch,Batch,FR,https://batch.com,
+BidMachine,BidMachine,—,https://bidmachine.io/,Ownership and headquarters not verified; listed under its own name
+ChartBoost,Take-Two Interactive,US,https://www.businesswire.com/news/home/20210805005108/en,Zynga closed its acquisition of Chartboost on 4 Aug 2021 (this release); Take-Two completed its combination with Zynga on 23 May 2022 (https://www.gamedeveloper.com/press-release/take-two-interactive-software-inc-completes-combination-with-zynga-inc)
+ComScore,Comscore,US,https://comscore.com/,
+Facebook Ads,Meta,US,https://developers.facebook.com/docs/android,Facebook SDK for Android (Audience Network)
+Flurry,Yahoo,US,https://en.wikipedia.org/wiki/Flurry_(company),Acquired by Yahoo in 2014; the Exodus catalogue lists developer.yahoo.com as its site
+Fyber,Digital Turbine,US,https://www.fyber.com/,Fyber was acquired by Digital Turbine
+Huawei Mobile Services (HMS) Core,Huawei,CN,https://developer.huawei.com/consumer/en/hms,
+HyprMX,HyprMX,US,https://www.hyprmx.com,
+Inmobi,InMobi,IN,http://inmobi.com,Founded and run from Bengaluru
+Mapbox,Mapbox,US,https://www.mapbox.com/,
+Mintegral,Mobvista,CN,https://www.mintegral.com/en/,Mintegral is Mobvista's ad platform
+Ogury Presage,Ogury,—,https://ogury.com/company,"Presage is an Ogury SDK (Exodus catalogue); offices in several countries, headquarters not verified"
+OneSignal,OneSignal,US,https://onesignal.com/,
+Pangle,ByteDance,CN,https://www.pangleglobal.com/terms,"Pangle's terms define 'Pangle' as ByteDance Pte. Ltd (Singapore), a ByteDance company"
+Prebid Mobile,Prebid.org (open-source project),—,https://prebid.org,Industry open-source project; not a company
+PubNative,Verve Group,—,https://pubnative.net/,PubNative is part of Verve Group
+Segment,Twilio,US,https://segment.com/,Segment is a Twilio company
+Smaato,Verve Group,—,https://smaato.com,Smaato is part of Verve Group
+SmartLook,Smartlook,—,https://www.smartlook.com/,Listed under its own name; current ownership not verified
+SuperAwesome,SuperAwesome,GB,https://www.superawesome.com/blog/superawesome-leadership-to-acquire-company-from-epic-games/,Owned by Epic Games 2020-2024; independent again after a management buyout
+Tapjoy,Unity,US,https://www.tapjoy.com/,Tapjoy came to Unity through ironSource
+Unity3d Ads,Unity,US,https://unity3d.com/,
+Vungle,Liftoff,US,https://vungle.com,Vungle merged into Liftoff
+Yandex Ad,Yandex,RU,https://www.yandex.com/,
+ironSource,Unity,US,https://www.ironsrc.com,ironSource merged with Unity
+maio by i-mobile,i-mobile,JP,https://adpf-info.i-mobile.co.jp/en/,
+myTarget,VK,RU,https://target.my.com/,myTarget is VK's ad platform
+Appdynamics,Cisco,US,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2017/m03/cisco-completes-acquisition-of-appdynamics.html,Cisco completed the acquisition in March 2017
+Snowplow,Snowplow Analytics,GB,https://snowplow.io/,

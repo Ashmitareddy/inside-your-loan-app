@@ -1,0 +1,9 @@
+{
+ "appId": "com.google.android.apps.weather",
+ "title": "Weather",
+ "genre": "Weather",
+ "developer": "Google LLC",
+ "installs": "1+",
+ "minInstalls": 1,
+ "score": 3.61
+}

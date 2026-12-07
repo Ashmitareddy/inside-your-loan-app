@@ -1,0 +1,2841 @@
+{
+ "nodes": [
+  {
+   "id": "a:org.altruist.BajajExperia",
+   "type": "app",
+   "label": "Bajaj Finance: EMI, Loan & UPI",
+   "category": "loan",
+   "degree": 14,
+   "twin_group": null,
+   "x": 0.405,
+   "y": 0.5829
+  },
+  {
+   "id": "a:com.kreditbee.android",
+   "type": "app",
+   "label": "KreditBee: Personal Loans, UPI",
+   "category": "loan",
+   "degree": 8,
+   "twin_group": null,
+   "x": 0.5103,
+   "y": 0.5744
+  },
+  {
+   "id": "a:com.mobikwik_new",
+   "type": "app",
+   "label": "MobiKwik: Loans, UPI & Wallet",
+   "category": "loan",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.4768,
+   "y": 0.6372
+  },
+  {
+   "id": "a:com.fastbanking",
+   "type": "app",
+   "label": "Kissht: Instant Personal Loans",
+   "category": "loan",
+   "degree": 12,
+   "twin_group": null,
+   "x": 0.4272,
+   "y": 0.4331
+  },
+  {
+   "id": "a:com.branch_international.branch.branch_demo_android",
+   "type": "app",
+   "label": "Branch Instant Personal Loan",
+   "category": "loan",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.3361,
+   "y": 0.3779
+  },
+  {
+   "id": "a:com.ideopay.user",
+   "type": "app",
+   "label": "RING by Kissht: Personal Loan",
+   "category": "loan",
+   "degree": 13,
+   "twin_group": null,
+   "x": 0.395,
+   "y": 0.4405
+  },
+  {
+   "id": "a:com.mpokket.app",
+   "type": "app",
+   "label": "mPokket: Instant Loan App",
+   "category": "loan",
+   "degree": 10,
+   "twin_group": null,
+   "x": 0.4563,
+   "y": 0.6899
+  },
+  {
+   "id": "a:com.innofinsolutions.instamoney",
+   "type": "app",
+   "label": "Instant Loan App - InstaMoney",
+   "category": "loan",
+   "degree": 12,
+   "twin_group": null,
+   "x": 0.559,
+   "y": 0.5576
+  },
+  {
+   "id": "a:com.rupeeredee.app",
+   "type": "app",
+   "label": "RupeeRedee - Personal Loan App",
+   "category": "loan",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.5101,
+   "y": 0.3987
+  },
+  {
+   "id": "a:com.earlysalary.android",
+   "type": "app",
+   "label": "Fibe: Instant Personal Loan",
+   "category": "loan",
+   "degree": 8,
+   "twin_group": null,
+   "x": 0.4761,
+   "y": 0.4037
+  },
+  {
+   "id": "a:com.citrus.citruspay",
+   "type": "app",
+   "label": "LazyPay: Loan App & Pay Later",
+   "category": "loan",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.5451,
+   "y": 0.7211
+  },
+  {
+   "id": "a:com.iexceed.appzillon.ippbMB",
+   "type": "app",
+   "label": "IPPB Mobile Banking",
+   "category": "bank",
+   "degree": 0,
+   "twin_group": null,
+   "x": 0.8,
+   "y": 1.0
+  },
+  {
+   "id": "a:com.sbi.lotusintouch",
+   "type": "app",
+   "label": "YONO SBI: Banking, UPI & Pay",
+   "category": "bank",
+   "degree": 2,
+   "twin_group": null,
+   "x": 0.3684,
+   "y": 0.8241
+  },
+  {
+   "id": "a:com.axis.mobile",
+   "type": "app",
+   "label": "Axis Mobile: Pay, Invest & UPI",
+   "category": "bank",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.3602,
+   "y": 0.679
+  },
+  {
+   "id": "a:com.bankofbaroda.mconnect",
+   "type": "app",
+   "label": "bob World:Banking & Experience",
+   "category": "bank",
+   "degree": 3,
+   "twin_group": null,
+   "x": 0.4114,
+   "y": 0.7682
+  },
+  {
+   "id": "a:com.canarabank.mobility",
+   "type": "app",
+   "label": "Canara ai1- Mobile Banking App",
+   "category": "bank",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.4927,
+   "y": 0.6807
+  },
+  {
+   "id": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "type": "app",
+   "label": "Kotak Bank: 811 Mobile App",
+   "category": "bank",
+   "degree": 6,
+   "twin_group": null,
+   "x": 0.5139,
+   "y": 0.7148
+  },
+  {
+   "id": "a:com.freecharge.android",
+   "type": "app",
+   "label": "Freecharge UPI & Bill Payments",
+   "category": "bank",
+   "degree": 9,
+   "twin_group": null,
+   "x": 0.5489,
+   "y": 0.6501
+  },
+  {
+   "id": "a:com.infrasoft.uboi",
+   "type": "app",
+   "label": "Union ease - Mobile Banking",
+   "category": "bank",
+   "degree": 2,
+   "twin_group": null,
+   "x": 0.2357,
+   "y": 0.6064
+  },
+  {
+   "id": "a:com.csam.icici.bank.imobile",
+   "type": "app",
+   "label": "iMobile: Loan, Cards & Banking",
+   "category": "bank",
+   "degree": 9,
+   "twin_group": null,
+   "x": 0.4225,
+   "y": 0.7102
+  },
+  {
+   "id": "a:com.ausmallfinancebank.amb",
+   "type": "app",
+   "label": "AU 0101: Mobile Banking App",
+   "category": "bank",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.3307,
+   "y": 0.6617
+  },
+  {
+   "id": "a:com.google.android.apps.nbu.paisa.user",
+   "type": "app",
+   "label": "Google Pay: Secure UPI payment",
+   "category": "payments",
+   "degree": 1,
+   "twin_group": null,
+   "x": 0.185,
+   "y": 0.5367
+  },
+  {
+   "id": "a:com.phonepe.app",
+   "type": "app",
+   "label": "PhonePe UPI, Personal Loan App",
+   "category": "payments",
+   "degree": 9,
+   "twin_group": null,
+   "x": 0.4845,
+   "y": 0.5003
+  },
+  {
+   "id": "a:net.one97.paytm",
+   "type": "app",
+   "label": "Paytm: Secure UPI Payments",
+   "category": "payments",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.5986,
+   "y": 0.5977
+  },
+  {
+   "id": "a:com.myairtelapp",
+   "type": "app",
+   "label": "Airtel: Recharge, Bank & Loans",
+   "category": "payments",
+   "degree": 11,
+   "twin_group": null,
+   "x": 0.4336,
+   "y": 0.4963
+  },
+  {
+   "id": "a:com.whizdm.moneyview.loans",
+   "type": "app",
+   "label": "Moneyview: UPI, Personal Loans",
+   "category": "payments",
+   "degree": 9,
+   "twin_group": null,
+   "x": 0.487,
+   "y": 0.593
+  },
+  {
+   "id": "a:com.naviapp",
+   "type": "app",
+   "label": "Navi: UPI, Payments, Insurance",
+   "category": "payments",
+   "degree": 4,
+   "twin_group": null,
+   "x": 0.3024,
+   "y": 0.563
+  },
+  {
+   "id": "a:in.org.npci.upiapp",
+   "type": "app",
+   "label": "BHIM Bharat's Own Payments App",
+   "category": "payments",
+   "degree": 6,
+   "twin_group": null,
+   "x": 0.3489,
+   "y": 0.4693
+  },
+  {
+   "id": "a:com.phonepe.app.business",
+   "type": "app",
+   "label": "PhonePe Business UPI, Loan App",
+   "category": "payments",
+   "degree": 4,
+   "twin_group": null,
+   "x": 0.2445,
+   "y": 0.4832
+  },
+  {
+   "id": "a:com.fampay.in",
+   "type": "app",
+   "label": "FamApp by Trio: UPI & Card",
+   "category": "payments",
+   "degree": 13,
+   "twin_group": null,
+   "x": 0.4684,
+   "y": 0.3448
+  },
+  {
+   "id": "a:com.msf.angelmobile",
+   "type": "app",
+   "label": "Angel One: Stocks, Mutual Fund",
+   "category": "investing",
+   "degree": 8,
+   "twin_group": null,
+   "x": 0.3635,
+   "y": 0.5402
+  },
+  {
+   "id": "a:com.nextbillion.groww",
+   "type": "app",
+   "label": "Groww Stocks, Mutual Fund, IPO",
+   "category": "investing",
+   "degree": 6,
+   "twin_group": null,
+   "x": 0.352,
+   "y": 0.4217
+  },
+  {
+   "id": "a:in.upstox.app",
+   "type": "app",
+   "label": "Upstox Stocks IPO Mutual Funds",
+   "category": "investing",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.3725,
+   "y": 0.5987
+  },
+  {
+   "id": "a:com.dhan.live",
+   "type": "app",
+   "label": "Dhan: Stock Market Trading App",
+   "category": "investing",
+   "degree": 6,
+   "twin_group": null,
+   "x": 0.3897,
+   "y": 0.2615
+  },
+  {
+   "id": "a:com.kotak.neo",
+   "type": "app",
+   "label": "Kotak Neo: Stock Trading App",
+   "category": "investing",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.5215,
+   "y": 0.6666
+  },
+  {
+   "id": "a:com.smartspends",
+   "type": "app",
+   "label": "ET Money Mutual Fund, SIF, SIP",
+   "category": "investing",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.519,
+   "y": 0.4542
+  },
+  {
+   "id": "a:com.mosl.mobile",
+   "type": "app",
+   "label": "MO RIISE: Stocks, IPO & Demat",
+   "category": "investing",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.3218,
+   "y": 0.5036
+  },
+  {
+   "id": "a:com.cloudtradetech.sky",
+   "type": "app",
+   "label": "HDFC SKY: Demat Stocks IPO MF",
+   "category": "investing",
+   "degree": 5,
+   "twin_group": null,
+   "x": 0.3721,
+   "y": 0.7094
+  },
+  {
+   "id": "a:com.google.android.apps.magazines",
+   "type": "app",
+   "label": "Google News - Daily Headlines",
+   "category": "baseline",
+   "degree": 2,
+   "twin_group": null,
+   "x": 0.4563,
+   "y": 0.8237
+  },
+  {
+   "id": "a:com.cardfeed.video_public",
+   "type": "app",
+   "label": "Public - Indian Local Videos",
+   "category": "baseline",
+   "degree": 33,
+   "twin_group": 0,
+   "x": 0.7409,
+   "y": 0.3912
+  },
+  {
+   "id": "a:de.wetteronline.wetterapp",
+   "type": "app",
+   "label": "Weather & Radar Forecast",
+   "category": "baseline",
+   "degree": 10,
+   "twin_group": null,
+   "x": 0.6651,
+   "y": 0.5958
+  },
+  {
+   "id": "a:com.inmobi.weather",
+   "type": "app",
+   "label": "Weather",
+   "category": "baseline",
+   "degree": 16,
+   "twin_group": null,
+   "x": 0.5465,
+   "y": 0.3802
+  },
+  {
+   "id": "a:com.google.android.calculator",
+   "type": "app",
+   "label": "Calculator",
+   "category": "baseline",
+   "degree": 0,
+   "twin_group": null,
+   "x": 0.6,
+   "y": 1.0
+  },
+  {
+   "id": "a:com.calculator.hideu",
+   "type": "app",
+   "label": "HideU: Calculator Lock",
+   "category": "baseline",
+   "degree": 30,
+   "twin_group": 0,
+   "x": 0.7312,
+   "y": 0.4081
+  },
+  {
+   "id": "a:com.duolingo",
+   "type": "app",
+   "label": "Duolingo: Learn Languages",
+   "category": "baseline",
+   "degree": 31,
+   "twin_group": null,
+   "x": 0.7466,
+   "y": 0.4038
+  },
+  {
+   "id": "a:com.google.android.apps.classroom",
+   "type": "app",
+   "label": "Google Classroom",
+   "category": "baseline",
+   "degree": 0,
+   "twin_group": null,
+   "x": 0.2,
+   "y": 1.0
+  },
+  {
+   "id": "a:com.google.android.apps.docs",
+   "type": "app",
+   "label": "Google Drive",
+   "category": "baseline",
+   "degree": 0,
+   "twin_group": null,
+   "x": 0.4,
+   "y": 1.0
+  },
+  {
+   "id": "a:com.google.android.apps.nbu.files",
+   "type": "app",
+   "label": "Files by Google",
+   "category": "baseline",
+   "degree": 1,
+   "twin_group": null,
+   "x": 0.5847,
+   "y": 0.8377
+  },
+  {
+   "id": "a:co.tslc.cashe.android",
+   "type": "app",
+   "label": "CASHe: Quick Personal Loan App",
+   "category": "loan",
+   "degree": 11,
+   "twin_group": null,
+   "x": 0.4975,
+   "y": 0.3643
+  },
+  {
+   "id": "a:com.kotak.bank.mobile",
+   "type": "app",
+   "label": "Kotak Bank",
+   "category": "bank",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.5259,
+   "y": 0.6064
+  },
+  {
+   "id": "a:com.hdfcbank.android.now",
+   "type": "app",
+   "label": "HDFC Bank App: Banking & Cards",
+   "category": "bank",
+   "degree": 4,
+   "twin_group": null,
+   "x": 0.326,
+   "y": 0.8297
+  },
+  {
+   "id": "a:com.tatadigital.tcp",
+   "type": "app",
+   "label": "Tata Neu: UPI, Cards, Rewards",
+   "category": "payments",
+   "degree": 7,
+   "twin_group": null,
+   "x": 0.2469,
+   "y": 0.6987
+  },
+  {
+   "id": "t:12",
+   "type": "tracker",
+   "label": "AppsFlyer",
+   "owner": "AppsFlyer",
+   "degree": 32,
+   "x": 0.464,
+   "y": 0.535
+  },
+  {
+   "id": "t:23",
+   "type": "tracker",
+   "label": "Batch",
+   "owner": "Batch",
+   "degree": 1,
+   "x": 0.8453,
+   "y": 0.7943
+  },
+  {
+   "id": "t:25",
+   "type": "tracker",
+   "label": "Flurry",
+   "owner": "Yahoo",
+   "degree": 1,
+   "x": 0.943,
+   "y": 0.1821
+  },
+  {
+   "id": "t:27",
+   "type": "tracker",
+   "label": "Google CrashLytics",
+   "owner": "Google",
+   "degree": 42,
+   "x": 0.4569,
+   "y": 0.5591
+  },
+  {
+   "id": "t:34",
+   "type": "tracker",
+   "label": "Ogury Presage",
+   "owner": "Ogury",
+   "degree": 3,
+   "x": 0.8985,
+   "y": 0.4574
+  },
+  {
+   "id": "t:48",
+   "type": "tracker",
+   "label": "Google Analytics",
+   "owner": "Google",
+   "degree": 13,
+   "x": 0.4386,
+   "y": 0.6504
+  },
+  {
+   "id": "t:49",
+   "type": "tracker",
+   "label": "Google Firebase Analytics",
+   "owner": "Google",
+   "degree": 45,
+   "x": 0.4676,
+   "y": 0.5502
+  },
+  {
+   "id": "t:52",
+   "type": "tracker",
+   "label": "Adjust",
+   "owner": "AppLovin",
+   "degree": 3,
+   "x": 0.5889,
+   "y": 0.2994
+  },
+  {
+   "id": "t:53",
+   "type": "tracker",
+   "label": "ChartBoost",
+   "owner": "Take-Two Interactive",
+   "degree": 3,
+   "x": 0.8568,
+   "y": 0.4573
+  },
+  {
+   "id": "t:56",
+   "type": "tracker",
+   "label": "ComScore",
+   "owner": "Comscore",
+   "degree": 1,
+   "x": 1.0,
+   "y": 0.2856
+  },
+  {
+   "id": "t:62",
+   "type": "tracker",
+   "label": "Segment",
+   "owner": "Twilio",
+   "degree": 3,
+   "x": 0.5295,
+   "y": 0.1915
+  },
+  {
+   "id": "t:65",
+   "type": "tracker",
+   "label": "Facebook Ads",
+   "owner": "Meta",
+   "degree": 5,
+   "x": 0.7129,
+   "y": 0.4591
+  },
+  {
+   "id": "t:66",
+   "type": "tracker",
+   "label": "Facebook Analytics",
+   "owner": "Meta",
+   "degree": 15,
+   "x": 0.5716,
+   "y": 0.4844
+  },
+  {
+   "id": "t:67",
+   "type": "tracker",
+   "label": "Facebook Login",
+   "owner": "Meta",
+   "degree": 15,
+   "x": 0.5627,
+   "y": 0.4564
+  },
+  {
+   "id": "t:69",
+   "type": "tracker",
+   "label": "Facebook Places",
+   "owner": "Meta",
+   "degree": 3,
+   "x": 0.4497,
+   "y": 0.2116
+  },
+  {
+   "id": "t:70",
+   "type": "tracker",
+   "label": "Facebook Share",
+   "owner": "Meta",
+   "degree": 13,
+   "x": 0.5715,
+   "y": 0.4312
+  },
+  {
+   "id": "t:72",
+   "type": "tracker",
+   "label": "AppLovin (MAX and SparkLabs)",
+   "owner": "AppLovin",
+   "degree": 3,
+   "x": 0.8786,
+   "y": 0.3822
+  },
+  {
+   "id": "t:83",
+   "type": "tracker",
+   "label": "Smaato",
+   "owner": "Verve Group",
+   "degree": 3,
+   "x": 0.8465,
+   "y": 0.5046
+  },
+  {
+   "id": "t:92",
+   "type": "tracker",
+   "label": "Amazon Advertisement",
+   "owner": "Amazon",
+   "degree": 5,
+   "x": 0.7375,
+   "y": 0.486
+  },
+  {
+   "id": "t:104",
+   "type": "tracker",
+   "label": "Fyber",
+   "owner": "Digital Turbine",
+   "degree": 4,
+   "x": 0.7088,
+   "y": 0.2952
+  },
+  {
+   "id": "t:105",
+   "type": "tracker",
+   "label": "Google Tag Manager",
+   "owner": "Google",
+   "degree": 10,
+   "x": 0.4133,
+   "y": 0.622
+  },
+  {
+   "id": "t:106",
+   "type": "tracker",
+   "label": "Inmobi",
+   "owner": "InMobi",
+   "degree": 4,
+   "x": 0.6966,
+   "y": 0.2645
+  },
+  {
+   "id": "t:108",
+   "type": "tracker",
+   "label": "Snowplow",
+   "owner": "Snowplow Analytics",
+   "degree": 1,
+   "x": 0.0262,
+   "y": 0.8107
+  },
+  {
+   "id": "t:118",
+   "type": "tracker",
+   "label": "MixPanel",
+   "owner": "Mixpanel",
+   "degree": 14,
+   "x": 0.5192,
+   "y": 0.5026
+  },
+  {
+   "id": "t:121",
+   "type": "tracker",
+   "label": "Unity3d Ads",
+   "owner": "Unity",
+   "degree": 3,
+   "x": 0.8334,
+   "y": 0.3196
+  },
+  {
+   "id": "t:124",
+   "type": "tracker",
+   "label": "Yandex Ad",
+   "owner": "Yandex",
+   "degree": 3,
+   "x": 0.7871,
+   "y": 0.2651
+  },
+  {
+   "id": "t:125",
+   "type": "tracker",
+   "label": "Amplitude",
+   "owner": "Amplitude",
+   "degree": 7,
+   "x": 0.4042,
+   "y": 0.3732
+  },
+  {
+   "id": "t:130",
+   "type": "tracker",
+   "label": "New Relic",
+   "owner": "New Relic",
+   "degree": 1,
+   "x": 0.1428,
+   "y": 0.6675
+  },
+  {
+   "id": "t:137",
+   "type": "tracker",
+   "label": "Dynatrace",
+   "owner": "Dynatrace",
+   "degree": 3,
+   "x": 0.4432,
+   "y": 0.8929
+  },
+  {
+   "id": "t:146",
+   "type": "tracker",
+   "label": "ironSource",
+   "owner": "Unity",
+   "degree": 3,
+   "x": 0.7697,
+   "y": 0.2265
+  },
+  {
+   "id": "t:167",
+   "type": "tracker",
+   "label": "Branch",
+   "owner": "Branch",
+   "degree": 6,
+   "x": 0.3173,
+   "y": 0.6223
+  },
+  {
+   "id": "t:169",
+   "type": "tracker",
+   "label": "Vungle",
+   "owner": "Liftoff",
+   "degree": 3,
+   "x": 0.857,
+   "y": 0.3495
+  },
+  {
+   "id": "t:171",
+   "type": "tracker",
+   "label": "Mapbox",
+   "owner": "Mapbox",
+   "degree": 1,
+   "x": 0.0,
+   "y": 0.4715
+  },
+  {
+   "id": "t:174",
+   "type": "tracker",
+   "label": "CleverTap",
+   "owner": "CleverTap",
+   "degree": 20,
+   "x": 0.4037,
+   "y": 0.6596
+  },
+  {
+   "id": "t:183",
+   "type": "tracker",
+   "label": "PubNative",
+   "owner": "Verve Group",
+   "degree": 3,
+   "x": 0.9056,
+   "y": 0.4224
+  },
+  {
+   "id": "t:189",
+   "type": "tracker",
+   "label": "HyprMX",
+   "owner": "HyprMX",
+   "degree": 3,
+   "x": 0.8812,
+   "y": 0.4926
+  },
+  {
+   "id": "t:193",
+   "type": "tracker",
+   "label": "OneSignal",
+   "owner": "OneSignal",
+   "degree": 1,
+   "x": 0.246,
+   "y": 0.0344
+  },
+  {
+   "id": "t:194",
+   "type": "tracker",
+   "label": "Appdynamics",
+   "owner": "Cisco",
+   "degree": 1,
+   "x": 0.0612,
+   "y": 0.8746
+  },
+  {
+   "id": "t:198",
+   "type": "tracker",
+   "label": "myTarget",
+   "owner": "VK",
+   "degree": 3,
+   "x": 0.8851,
+   "y": 0.3099
+  },
+  {
+   "id": "t:199",
+   "type": "tracker",
+   "label": "Tapjoy",
+   "owner": "Unity",
+   "degree": 3,
+   "x": 0.8441,
+   "y": 0.2482
+  },
+  {
+   "id": "t:200",
+   "type": "tracker",
+   "label": "Mintegral",
+   "owner": "Mobvista",
+   "degree": 3,
+   "x": 0.8093,
+   "y": 0.2289
+  },
+  {
+   "id": "t:207",
+   "type": "tracker",
+   "label": "Bugsnag",
+   "owner": "SmartBear",
+   "degree": 8,
+   "x": 0.4034,
+   "y": 0.3238
+  },
+  {
+   "id": "t:229",
+   "type": "tracker",
+   "label": "Adobe Experience Cloud",
+   "owner": "Adobe",
+   "degree": 6,
+   "x": 0.284,
+   "y": 0.7712
+  },
+  {
+   "id": "t:238",
+   "type": "tracker",
+   "label": "Microsoft Visual Studio App Center Crashes",
+   "owner": "Microsoft",
+   "degree": 2,
+   "x": 0.2642,
+   "y": 0.2859
+  },
+  {
+   "id": "t:243",
+   "type": "tracker",
+   "label": "Microsoft Visual Studio App Center Analytics",
+   "owner": "Microsoft",
+   "degree": 2,
+   "x": 0.2355,
+   "y": 0.3339
+  },
+  {
+   "id": "t:251",
+   "type": "tracker",
+   "label": "Singular",
+   "owner": "Singular",
+   "degree": 2,
+   "x": 0.3087,
+   "y": 0.1812
+  },
+  {
+   "id": "t:253",
+   "type": "tracker",
+   "label": "UXCam",
+   "owner": "UXCam",
+   "degree": 2,
+   "x": 0.6693,
+   "y": 0.7948
+  },
+  {
+   "id": "t:268",
+   "type": "tracker",
+   "label": "MoEngage",
+   "owner": "MoEngage",
+   "degree": 8,
+   "x": 0.4214,
+   "y": 0.5238
+  },
+  {
+   "id": "t:291",
+   "type": "tracker",
+   "label": "SmartLook",
+   "owner": "Smartlook",
+   "degree": 3,
+   "x": 0.4933,
+   "y": 0.1846
+  },
+  {
+   "id": "t:312",
+   "type": "tracker",
+   "label": "Google AdMob",
+   "owner": "Google",
+   "degree": 17,
+   "x": 0.5815,
+   "y": 0.5327
+  },
+  {
+   "id": "t:322",
+   "type": "tracker",
+   "label": "maio by i-mobile",
+   "owner": "i-mobile",
+   "degree": 3,
+   "x": 0.9014,
+   "y": 0.3427
+  },
+  {
+   "id": "t:328",
+   "type": "tracker",
+   "label": "IAB Open Measurement",
+   "owner": "IAB Tech Lab",
+   "degree": 9,
+   "x": 0.6189,
+   "y": 0.4819
+  },
+  {
+   "id": "t:333",
+   "type": "tracker",
+   "label": "Huawei Mobile Services (HMS) Core",
+   "owner": "Huawei",
+   "degree": 1,
+   "x": 0.3052,
+   "y": 0.0
+  },
+  {
+   "id": "t:347",
+   "type": "tracker",
+   "label": "Prebid Mobile",
+   "owner": "Prebid.org (open-source project)",
+   "degree": 2,
+   "x": 0.8476,
+   "y": 0.6108
+  },
+  {
+   "id": "t:363",
+   "type": "tracker",
+   "label": "Pangle",
+   "owner": "ByteDance",
+   "degree": 3,
+   "x": 0.8664,
+   "y": 0.2805
+  },
+  {
+   "id": "t:368",
+   "type": "tracker",
+   "label": "Appodeal Stack",
+   "owner": "Appodeal",
+   "degree": 3,
+   "x": 0.8571,
+   "y": 0.414
+  },
+  {
+   "id": "t:370",
+   "type": "tracker",
+   "label": "BidMachine",
+   "owner": "BidMachine",
+   "degree": 3,
+   "x": 0.8227,
+   "y": 0.2803
+  },
+  {
+   "id": "t:378",
+   "type": "tracker",
+   "label": "SuperAwesome",
+   "owner": "SuperAwesome",
+   "degree": 3,
+   "x": 0.9128,
+   "y": 0.384
+  },
+  {
+   "id": "t:392",
+   "type": "tracker",
+   "label": "Facebook Flipper",
+   "owner": "Meta",
+   "degree": 4,
+   "x": 0.3337,
+   "y": 0.3198
+  },
+  {
+   "id": "t:412",
+   "type": "tracker",
+   "label": "OpenTelemetry (OpenCensus, OpenTracing)",
+   "owner": "OpenTelemetry (open-source project)",
+   "degree": 3,
+   "x": 0.5395,
+   "y": 0.8632
+  },
+  {
+   "id": "t:435",
+   "type": "tracker",
+   "label": "UserExperior",
+   "owner": "UserExperior",
+   "degree": 5,
+   "x": 0.3007,
+   "y": 0.6923
+  },
+  {
+   "id": "t:447",
+   "type": "tracker",
+   "label": "Sentry",
+   "owner": "Sentry",
+   "degree": 14,
+   "x": 0.4399,
+   "y": 0.4629
+  }
+ ],
+ "links": [
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:66"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:67"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:130"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:229"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:70"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:167"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:328"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:105"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:12"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:174"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:48"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:49"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:435"
+  },
+  {
+   "source": "a:org.altruist.BajajExperia",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.kreditbee.android",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:167"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.mobikwik_new",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:238"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:243"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.fastbanking",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.branch_international.branch.branch_demo_android",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.branch_international.branch.branch_demo_android",
+   "target": "t:251"
+  },
+  {
+   "source": "a:com.branch_international.branch.branch_demo_android",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.branch_international.branch.branch_demo_android",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.branch_international.branch.branch_demo_android",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:392"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:238"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:243"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:435"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.ideopay.user",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:435"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.mpokket.app",
+   "target": "t:412"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:52"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:253"
+  },
+  {
+   "source": "a:com.innofinsolutions.instamoney",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:69"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.rupeeredee.app",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:69"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.earlysalary.android",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.citrus.citruspay",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.citrus.citruspay",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.citrus.citruspay",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.citrus.citruspay",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.citrus.citruspay",
+   "target": "t:253"
+  },
+  {
+   "source": "a:com.sbi.lotusintouch",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.sbi.lotusintouch",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:229"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.axis.mobile",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.bankofbaroda.mconnect",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.bankofbaroda.mconnect",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.bankofbaroda.mconnect",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.canarabank.mobility",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.canarabank.mobility",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.canarabank.mobility",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.canarabank.mobility",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.canarabank.mobility",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge",
+   "target": "t:412"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:137"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.freecharge.android",
+   "target": "t:412"
+  },
+  {
+   "source": "a:com.infrasoft.uboi",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.infrasoft.uboi",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:229"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:137"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.csam.icici.bank.imobile",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.ausmallfinancebank.amb",
+   "target": "t:229"
+  },
+  {
+   "source": "a:com.ausmallfinancebank.amb",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.ausmallfinancebank.amb",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.ausmallfinancebank.amb",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.ausmallfinancebank.amb",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.google.android.apps.nbu.paisa.user",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:328"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:125"
+  },
+  {
+   "source": "a:com.phonepe.app",
+   "target": "t:447"
+  },
+  {
+   "source": "a:net.one97.paytm",
+   "target": "t:66"
+  },
+  {
+   "source": "a:net.one97.paytm",
+   "target": "t:328"
+  },
+  {
+   "source": "a:net.one97.paytm",
+   "target": "t:12"
+  },
+  {
+   "source": "a:net.one97.paytm",
+   "target": "t:49"
+  },
+  {
+   "source": "a:net.one97.paytm",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:167"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:328"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:125"
+  },
+  {
+   "source": "a:com.myairtelapp",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:167"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.whizdm.moneyview.loans",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.naviapp",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.naviapp",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.naviapp",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.naviapp",
+   "target": "t:167"
+  },
+  {
+   "source": "a:in.org.npci.upiapp",
+   "target": "t:268"
+  },
+  {
+   "source": "a:in.org.npci.upiapp",
+   "target": "t:12"
+  },
+  {
+   "source": "a:in.org.npci.upiapp",
+   "target": "t:49"
+  },
+  {
+   "source": "a:in.org.npci.upiapp",
+   "target": "t:27"
+  },
+  {
+   "source": "a:in.org.npci.upiapp",
+   "target": "t:125"
+  },
+  {
+   "source": "a:in.org.npci.upiapp",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.phonepe.app.business",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.phonepe.app.business",
+   "target": "t:171"
+  },
+  {
+   "source": "a:com.phonepe.app.business",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.phonepe.app.business",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:291"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:69"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:251"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:125"
+  },
+  {
+   "source": "a:com.fampay.in",
+   "target": "t:62"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:105"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:125"
+  },
+  {
+   "source": "a:com.msf.angelmobile",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.nextbillion.groww",
+   "target": "t:392"
+  },
+  {
+   "source": "a:com.nextbillion.groww",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.nextbillion.groww",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.nextbillion.groww",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.nextbillion.groww",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.nextbillion.groww",
+   "target": "t:447"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:105"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:12"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:174"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:48"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:49"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:118"
+  },
+  {
+   "source": "a:in.upstox.app",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.dhan.live",
+   "target": "t:193"
+  },
+  {
+   "source": "a:com.dhan.live",
+   "target": "t:333"
+  },
+  {
+   "source": "a:com.dhan.live",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.dhan.live",
+   "target": "t:52"
+  },
+  {
+   "source": "a:com.dhan.live",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.dhan.live",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.kotak.neo",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.kotak.neo",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.kotak.neo",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.kotak.neo",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.kotak.neo",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.smartspends",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.mosl.mobile",
+   "target": "t:392"
+  },
+  {
+   "source": "a:com.mosl.mobile",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.mosl.mobile",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.mosl.mobile",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.mosl.mobile",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.cloudtradetech.sky",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.cloudtradetech.sky",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.cloudtradetech.sky",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.cloudtradetech.sky",
+   "target": "t:435"
+  },
+  {
+   "source": "a:com.cloudtradetech.sky",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.google.android.apps.magazines",
+   "target": "t:48"
+  },
+  {
+   "source": "a:com.google.android.apps.magazines",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:146"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:25"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:34"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:169"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:53"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:183"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:56"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:189"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:65"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:322"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:198"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:72"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:199"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:200"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:328"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:83"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:92"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:104"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:106"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:363"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:368"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:370"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:121"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:378"
+  },
+  {
+   "source": "a:com.cardfeed.video_public",
+   "target": "t:124"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:65"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:66"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:328"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:12"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:49"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:347"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:23"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:312"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:27"
+  },
+  {
+   "source": "a:de.wetteronline.wetterapp",
+   "target": "t:92"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:65"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:291"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:104"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:328"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:106"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:392"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:268"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:207"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:92"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:125"
+  },
+  {
+   "source": "a:com.inmobi.weather",
+   "target": "t:62"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:146"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:34"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:169"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:53"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:183"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:189"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:65"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:322"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:198"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:72"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:199"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:200"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:328"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:83"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:92"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:104"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:106"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:363"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:368"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:370"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:121"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:378"
+  },
+  {
+   "source": "a:com.calculator.hideu",
+   "target": "t:124"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:146"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:34"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:169"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:52"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:53"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:183"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:189"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:65"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:66"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:67"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:322"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:70"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:198"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:72"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:199"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:200"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:328"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:83"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:347"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:92"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:104"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:106"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:363"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:368"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:370"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:121"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:378"
+  },
+  {
+   "source": "a:com.duolingo",
+   "target": "t:124"
+  },
+  {
+   "source": "a:com.google.android.apps.nbu.files",
+   "target": "t:49"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:66"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:67"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:291"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:70"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:12"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:207"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:49"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:118"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:27"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:125"
+  },
+  {
+   "source": "a:co.tslc.cashe.android",
+   "target": "t:62"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:174"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:118"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:312"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.kotak.bank.mobile",
+   "target": "t:447"
+  },
+  {
+   "source": "a:com.hdfcbank.android.now",
+   "target": "t:137"
+  },
+  {
+   "source": "a:com.hdfcbank.android.now",
+   "target": "t:435"
+  },
+  {
+   "source": "a:com.hdfcbank.android.now",
+   "target": "t:27"
+  },
+  {
+   "source": "a:com.hdfcbank.android.now",
+   "target": "t:229"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:194"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:229"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:167"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:108"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:12"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:49"
+  },
+  {
+   "source": "a:com.tatadigital.tcp",
+   "target": "t:27"
+  }
+ ],
+ "twins": [
+  {
+   "apps": [
+    "com.calculator.hideu",
+    "com.cardfeed.video_public"
+   ],
+   "names": [
+    "HideU: Calculator Lock",
+    "Public - Indian Local Videos"
+   ],
+   "developers": [
+    "Public app",
+    "Smart Utils Dev Team"
+   ],
+   "categories": [
+    "baseline"
+   ],
+   "shared_trackers": [
+    "Amazon Advertisement",
+    "AppLovin (MAX and SparkLabs)",
+    "Appodeal Stack",
+    "AppsFlyer",
+    "BidMachine",
+    "ChartBoost",
+    "Facebook Ads",
+    "Facebook Analytics",
+    "Facebook Login",
+    "Facebook Share",
+    "Fyber",
+    "Google AdMob",
+    "Google CrashLytics",
+    "Google Firebase Analytics",
+    "HyprMX",
+    "IAB Open Measurement",
+    "Inmobi",
+    "Mintegral",
+    "Ogury Presage",
+    "Pangle",
+    "PubNative",
+    "Smaato",
+    "SuperAwesome",
+    "Tapjoy",
+    "Unity3d Ads",
+    "Vungle",
+    "Yandex Ad",
+    "ironSource",
+    "maio by i-mobile",
+    "myTarget"
+   ],
+   "min_jaccard": 0.909
+  }
+ ],
+ "top_cooccurring_pairs": [
+  {
+   "a": "Google CrashLytics",
+   "b": "Google Firebase Analytics",
+   "apps": 40
+  },
+  {
+   "a": "AppsFlyer",
+   "b": "Google Firebase Analytics",
+   "apps": 32
+  },
+  {
+   "a": "AppsFlyer",
+   "b": "Google CrashLytics",
+   "apps": 31
+  },
+  {
+   "a": "Google CrashLytics",
+   "b": "CleverTap",
+   "apps": 19
+  },
+  {
+   "a": "Google Firebase Analytics",
+   "b": "CleverTap",
+   "apps": 18
+  },
+  {
+   "a": "Google Firebase Analytics",
+   "b": "Google AdMob",
+   "apps": 17
+  },
+  {
+   "a": "Google CrashLytics",
+   "b": "Google AdMob",
+   "apps": 16
+  },
+  {
+   "a": "AppsFlyer",
+   "b": "CleverTap",
+   "apps": 15
+  },
+  {
+   "a": "Google Firebase Analytics",
+   "b": "Facebook Analytics",
+   "apps": 15
+  },
+  {
+   "a": "Google Firebase Analytics",
+   "b": "Facebook Login",
+   "apps": 15
+  }
+ ],
+ "max_jaccard_loan_pairs": 0.667,
+ "params": {
+  "twin_jaccard": 0.9,
+  "twin_min_trackers": 5
+ }
+}

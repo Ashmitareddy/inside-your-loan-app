@@ -1,0 +1,119 @@
+{
+	"meta": {
+		"title": "What’s Inside Your Loan App? Tracker code in India’s finance apps",
+		"description": "We X-rayed {claim:apps_with_report} Indian finance and everyday apps using Exodus Privacy reports: whose tracker code is packed inside, which sensitive permissions they ask for, and how instant-loan apps compare with banks."
+	},
+	"source": "Source: Exodus Privacy static-analysis reports (scanned {claim:report_date_min} to {claim:report_date_max}); app list built from Google Play India by rule. A tracker signature means the code is in the app, not that it is running.",
+	"hook": {
+		"headline": "Open up {claim:apps_with_report} finance and everyday apps and you find code from <span class=\"big\">{claim:distinct_trackers}</span> different trackers.",
+		"dek": "Exodus Privacy, a French non-profit, takes Android apps apart and lists the third-party tracking libraries packed inside. We read its reports for India’s biggest loan, bank, UPI and investing apps, plus some everyday apps for comparison. Scroll to look inside."
+	},
+	"ch1": {
+		"kicker": "01 · Count them",
+		"headline": "The median loan app here contains code from {claim:median_trackers_loan} trackers. The median bank app: {claim:median_trackers_bank}.",
+		"intro": "Exodus lists every known tracking or analytics library it finds in an app’s code. We counted them for the {claim:apps_with_report} apps that have a report. One catch, up front: loan apps’ reports are older (median scan {claim:median_report_date_loan}, against {claim:median_report_date_bank} for banks), so they describe older versions of those apps.",
+		"steps": [
+			"<p>Each dot is one app. The further right, the more tracker libraries Exodus found inside it. <span class=\"n-note\">n = {claim:apps_with_report} apps</span></p>",
+			"<p>The black tick is each group’s median. The grey bar is its {claim:ci_level} confidence interval. Loan apps: <strong>{claim:median_trackers_loan}</strong> (CI {claim:ci_low_trackers_loan}–{claim:ci_high_trackers_loan}). Bank apps: <strong>{claim:median_trackers_bank}</strong> (CI {claim:ci_low_trackers_bank}–{claim:ci_high_trackers_bank}).</p>",
+			"<p>Loan apps against banks: the gap in medians is {claim:diff_trackers_loan_bank} trackers, with an interval of {claim:diff_trackers_loan_bank_ci_low} to {claim:diff_trackers_loan_bank_ci_high} that stays above zero. Against payments apps the interval crosses zero ({claim:diff_trackers_loan_payments_ci_low} to {claim:diff_trackers_loan_payments_ci_high}), so call those two <em>similar</em>.</p>",
+			"<p>The most crowded app isn’t a finance app at all. {claim:max_trackers_app}, a local-video app, contains {claim:max_trackers}, mostly advertising libraries. At the other end, {claim:apps_zero_trackers} apps contain none we could find.</p>",
+			"<p>So loan apps carry more tracker code than banks in this set. But remember the dates: many loan reports are years old, and apps change with every update. Part of this gap may be time, not category.</p>"
+		]
+	},
+	"ch2": {
+		"kicker": "02 · Who’s inside",
+		"headline": "{claim:owner1_name}’s code is inside {claim:owner1_apps} of the {claim:apps_with_report} apps we could check.",
+		"body": [
+			"Most of it is plumbing: Firebase Analytics and Crashlytics, which help developers count users and catch crashes. The pair {claim:top_pair} turns up together in {claim:top_pair_apps} apps.",
+			"Next comes <a href=\"{claim:owner2_source}\" target=\"_blank\" rel=\"noopener\">{claim:owner2_name}</a>, a marketing-attribution company that tells advertisers which ad led to an install. Its code is in {claim:owner2_apps} apps, including {claim:owner2_apps_loan} of the {claim:n_loan} loan apps.",
+			"The sharpest split is <a href=\"{claim:owner3_source}\" target=\"_blank\" rel=\"noopener\">{claim:owner3_name}</a>. Its SDK (login, sharing and analytics code) is in <strong>{claim:owner3_apps_loan} of {claim:n_loan}</strong> loan apps but only <strong>{claim:owner3_apps_bank} of {claim:n_bank}</strong> bank apps. Banks lean on <a href=\"{claim:owner4_source}\" target=\"_blank\" rel=\"noopener\">{claim:owner4_name}</a>, a mobile-marketing platform, instead: it is in {claim:owner4_apps_bank} of the {claim:n_bank} bank apps.",
+			"Small samples, so read these as counts, not national rates. Every bar shows its <em>n</em>."
+		],
+		"source": "Source: Exodus Privacy reports. Each company name links to the page cited for it; every tracker-to-company link has its own source in data/curated/tracker_owner.csv."
+	},
+	"ch3": {
+		"kicker": "03 · What they can ask for",
+		"headline": "Bank apps declare more sensitive permissions than loan apps: a median of {claim:median_sensgroups_bank} groups against {claim:median_sensgroups_loan}.",
+		"body": [
+			"This is the opposite of what we expected. Each app’s manifest lists the permissions it may ask you for. We grouped the sensitive ones into {claim:n_sensitive_groups} groups.",
+			"<strong>None</strong> of the {claim:n_loan} loan apps with a report lists call-log access ({claim:permn_call_log_loan} of {claim:n_loan}), and {claim:permn_contacts_loan} of {claim:n_loan} list contacts. Every bank app lists contacts ({claim:permn_contacts_bank} of {claim:n_bank}), and {claim:permn_installed_apps_list_bank} of {claim:n_bank} ask to see which other apps are installed. The manifest doesn’t say why.",
+			"SMS is common everywhere in finance ({claim:permn_sms_loan} of {claim:n_loan} loan apps, {claim:permn_sms_bank} of {claim:n_bank} banks), and camera is near-universal. KYC usually needs a photo of you or your ID."
+		],
+		"rbi_note": "The RBI rules apply to regulated lenders’ apps. Declaring a permission is not the same as using it, and many loan reports here are older (median scan {claim:median_report_date_loan}). We don’t assess whether any app complies.",
+		"source": "Source: permissions declared in each app’s manifest, from Exodus Privacy reports; protection levels from the Android Manifest.permission reference. Declared is not the same as granted: Android asks you before an app gets any of these."
+	},
+	"ch4": {
+		"kicker": "04 · The twins",
+		"headline": "Only {claim:twin_groups} group of apps shares a near-identical tracker kit, and neither app is a finance app.",
+		"body": [
+			"We compared every app’s tracker list with every other’s. Apps from different developers can end up with the same kit when they’re built from one template, or when they use the same off-the-shelf toolkit.",
+			"Just {claim:twin1_size} apps cleared our bar ({claim:twin_jaccard} overlap, at least {claim:twin_min_trackers} trackers): {claim:twin1_names}, from {claim:twin1_developers} different developers. They share {claim:twin1_shared} trackers, and {claim:twin1_ads} of them are advertising libraries. That pattern fits a shared ad-mediation toolkit. The data can’t say more.",
+			"The closest two loan apps overlap by {claim:max_jaccard_loan_pairs}. No white-label clusters showed up among the lenders we could check. The smaller lenders, where shared templates would be likelier, mostly have no Exodus report."
+		]
+	},
+	"ch5": {
+		"kicker": "05 · Check yours",
+		"headline": "Look up any of the {claim:apps_in_list} apps we checked.",
+		"intro": "Type a name. You’ll see whose code is inside, which sensitive permissions its manifest lists, and a link to the full Exodus report with the exact version and scan date."
+	},
+	"means": {
+		"kicker": "What this means",
+		"headline": "Three things worth doing, none of them panic",
+		"items": [
+			{
+				"title": "Read the permission prompt, then use the permission manager",
+				"body": "Android asks before an app can read your contacts, SMS or call log. You can say no, and you can take it back later: <em>Settings → Security &amp; privacy → Privacy → Permission manager</em> (the path varies a little by phone). If a loan app stops working without your contacts, that tells you something too."
+			},
+			{
+				"title": "Look an app up on Exodus before you install it",
+				"body": "Search the package name at <a href=\"https://reports.exodus-privacy.eu.org\">reports.exodus-privacy.eu.org</a>. A long tracker list is not proof of misuse, but it does show how many companies’ code ships with the app. If an app has no report, you can ask Exodus to analyse it."
+			},
+			{
+				"title": "Know what the RBI rules say",
+				"body": "Under the RBI’s Digital Lending Directions, a regulated lender’s app should not access your files, contacts, call logs or telephony functions, and camera, microphone or location access is meant to be one-time, for KYC, with your consent. You can check whether a lending app is linked to a regulated bank or NBFC on the RBI’s website before you borrow."
+			}
+		]
+	},
+	"method": {
+		"headline": "How we did this, and what it can’t tell you",
+		"sections": [
+			{
+				"title": "What a “tracker signature” means (and doesn’t)",
+				"body": [
+					"Exodus Privacy downloads an app’s Android package and searches its code for the class names of known tracking and analytics libraries. A match means that library’s code is <strong>included in the app</strong>. It does not prove the library is switched on, what it collects, or where it sends data. Showing that would need dynamic analysis, which this project does not do.",
+					"Permissions are what the app’s manifest <strong>declares</strong>. On current Android versions, “dangerous” permissions such as contacts, SMS and call log still need you to tap Allow, so declared is not the same as granted.",
+					"The {claim:n_sensitive_groups} sensitive groups are contacts, SMS, call log, phone state, storage and media, camera, microphone, precise location and the installed-apps list. A few other permissions Android marks “dangerous” fall outside them, such as answering phone calls, reading photo locations and limited photo access, and are not counted."
+				]
+			},
+			{
+				"title": "How the {claim:apps_in_list} apps were chosen",
+				"body": [
+					"We searched Google Play (India, English) with {claim:n_finance_terms} fixed finance terms and {claim:n_baseline_terms} everyday terms and kept apps with at least {claim:min_installs} installs. An app counts as a <em>bank</em> app if a bank or a bank’s subsidiary publishes it. Otherwise its category is the first keyword in its own Play Store title: loan words make it a <em>loan</em> app, UPI/pay/wallet words a <em>payments</em> app, stocks/mutual-fund/demat words an <em>investing</em> app. One side effect: some lenders put “UPI” first in their title, so they count as payments.",
+					"Within each category we took the biggest apps by install bucket. For loan apps, {claim:loan_small_draw} of the {claim:loan_target} were drawn at random (fixed seed) from the smaller half of the pool, so smaller lenders are included. Foreign banks, global crypto and charting apps, and preinstalled phone-maker apps were excluded, each with a logged reason. The list was frozen on {claim:access_date}. Nothing was hand-picked to make a point.",
+					"{claim:apps_without_report} of the {claim:apps_in_list} apps have no Exodus report, mostly smaller loan apps. They stay in the search box as “no report”. We did not guess their contents."
+				]
+			},
+			{
+				"title": "Statistics",
+				"body": [
+					"Every comparison uses medians, because a few apps with very long tracker lists would pull an average around. The {claim:ci_level} confidence intervals come from a bootstrap: we resample each category’s apps {claim:n_boot} times (fixed seed) and take the middle {claim:ci_level} of the medians. Where intervals overlap a lot we say “similar”, not “higher”.",
+					"Each category has fewer than {claim:small_n} apps with reports, so every percentage is shown with its <em>n</em>. Treat them as a description of these apps, not of every app in India."
+				]
+			},
+			{
+				"title": "SDK twins",
+				"body": [
+					"For every pair of apps we compare their tracker sets with Jaccard similarity (shared trackers ÷ all trackers in either app). Apps with at least {claim:twin_min_trackers} trackers whose sets overlap by {claim:twin_jaccard} or more are grouped as “SDK twins”. Twins can come from a shared codebase, a white-label vendor, or simply a popular standard toolkit. The data can’t tell these apart, so we don’t claim to know which it is."
+				]
+			},
+			{
+				"title": "Limitations",
+				"body": [
+					"<strong>Sampling:</strong> Play Store only, Android only, one country, one week. Search ranking decides which apps were in the pool. <strong>Coverage:</strong> Exodus only analyses apps someone has asked about, so small apps are under-represented, and reports date from {claim:report_date_min} to {claim:report_date_max}. Apps change with every update. <strong>Measurement:</strong> static signatures can miss obfuscated or custom-built trackers, and an included library may never run. <strong>Classification:</strong> categories come from app titles. <strong>Company mapping:</strong> tracker-to-company links are hand-curated, with a source for each row.",
+					"<strong>What this cannot say:</strong> whether any app breaks a law or the RBI directions, whether any data was collected or shared, or how any company uses it. We describe what is packaged in the apps. We make no claims about anyone’s conduct."
+				]
+			}
+		]
+	},
+	"credits": "Data: <a href=\"https://exodus-privacy.eu.org\">Exodus Privacy</a> (non-profit, France), Google Play listings, Android developer docs (CC BY 2.5), Reserve Bank of India. Fonts: Newsreader, Instrument Sans, JetBrains Mono (SIL OFL). Illustrations drawn in code. Not affiliated with any app, company or regulator mentioned. Nothing here is financial or legal advice."
+}

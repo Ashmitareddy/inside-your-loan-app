@@ -1,0 +1,1634 @@
+[
+ {
+  "parent_company": "Google",
+  "country": "US",
+  "apps": 47,
+  "n": 52,
+  "share": 0.9038461538461539,
+  "by_category": {
+   "loan": {
+    "apps": 12,
+    "n": 12,
+    "share": 1.0
+   },
+   "bank": {
+    "apps": 10,
+    "n": 12,
+    "share": 0.8333333333333334
+   },
+   "payments": {
+    "apps": 10,
+    "n": 10,
+    "share": 1.0
+   },
+   "investing": {
+    "apps": 8,
+    "n": 8,
+    "share": 1.0
+   },
+   "baseline": {
+    "apps": 7,
+    "n": 10,
+    "share": 0.7
+   }
+  }
+ },
+ {
+  "parent_company": "AppsFlyer",
+  "country": "IL",
+  "apps": 32,
+  "n": 52,
+  "share": 0.6153846153846154,
+  "by_category": {
+   "loan": {
+    "apps": 9,
+    "n": 12,
+    "share": 0.75
+   },
+   "bank": {
+    "apps": 5,
+    "n": 12,
+    "share": 0.4166666666666667
+   },
+   "payments": {
+    "apps": 7,
+    "n": 10,
+    "share": 0.7
+   },
+   "investing": {
+    "apps": 7,
+    "n": 8,
+    "share": 0.875
+   },
+   "baseline": {
+    "apps": 4,
+    "n": 10,
+    "share": 0.4
+   }
+  }
+ },
+ {
+  "parent_company": "Meta",
+  "country": "US",
+  "apps": 21,
+  "n": 52,
+  "share": 0.40384615384615385,
+  "by_category": {
+   "loan": {
+    "apps": 9,
+    "n": 12,
+    "share": 0.75
+   },
+   "bank": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "payments": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   },
+   "investing": {
+    "apps": 3,
+    "n": 8,
+    "share": 0.375
+   },
+   "baseline": {
+    "apps": 5,
+    "n": 10,
+    "share": 0.5
+   }
+  }
+ },
+ {
+  "parent_company": "CleverTap",
+  "country": "US",
+  "apps": 20,
+  "n": 52,
+  "share": 0.38461538461538464,
+  "by_category": {
+   "loan": {
+    "apps": 6,
+    "n": 12,
+    "share": 0.5
+   },
+   "bank": {
+    "apps": 9,
+    "n": 12,
+    "share": 0.75
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 5,
+    "n": 8,
+    "share": 0.625
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Mixpanel",
+  "country": "US",
+  "apps": 14,
+  "n": 52,
+  "share": 0.2692307692307692,
+  "by_category": {
+   "loan": {
+    "apps": 5,
+    "n": 12,
+    "share": 0.4166666666666667
+   },
+   "bank": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "payments": {
+    "apps": 2,
+    "n": 10,
+    "share": 0.2
+   },
+   "investing": {
+    "apps": 3,
+    "n": 8,
+    "share": 0.375
+   },
+   "baseline": {
+    "apps": 2,
+    "n": 10,
+    "share": 0.2
+   }
+  }
+ },
+ {
+  "parent_company": "Sentry",
+  "country": "US",
+  "apps": 14,
+  "n": 52,
+  "share": 0.2692307692307692,
+  "by_category": {
+   "loan": {
+    "apps": 3,
+    "n": 12,
+    "share": 0.25
+   },
+   "bank": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "payments": {
+    "apps": 4,
+    "n": 10,
+    "share": 0.4
+   },
+   "investing": {
+    "apps": 4,
+    "n": 8,
+    "share": 0.5
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "IAB Tech Lab",
+  "country": "US",
+  "apps": 9,
+  "n": 52,
+  "share": 0.17307692307692307,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 5,
+    "n": 10,
+    "share": 0.5
+   }
+  }
+ },
+ {
+  "parent_company": "MoEngage",
+  "country": "US",
+  "apps": 8,
+  "n": 52,
+  "share": 0.15384615384615385,
+  "by_category": {
+   "loan": {
+    "apps": 3,
+    "n": 12,
+    "share": 0.25
+   },
+   "bank": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "payments": {
+    "apps": 2,
+    "n": 10,
+    "share": 0.2
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "SmartBear",
+  "country": "US",
+  "apps": 8,
+  "n": 52,
+  "share": 0.15384615384615385,
+  "by_category": {
+   "loan": {
+    "apps": 4,
+    "n": 12,
+    "share": 0.3333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 2,
+    "n": 10,
+    "share": 0.2
+   },
+   "investing": {
+    "apps": 1,
+    "n": 8,
+    "share": 0.125
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "Amplitude",
+  "country": "US",
+  "apps": 7,
+  "n": 52,
+  "share": 0.1346153846153846,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 4,
+    "n": 10,
+    "share": 0.4
+   },
+   "investing": {
+    "apps": 1,
+    "n": 8,
+    "share": 0.125
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "Adobe",
+  "country": "US",
+  "apps": 6,
+  "n": 52,
+  "share": 0.11538461538461539,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 4,
+    "n": 12,
+    "share": 0.3333333333333333
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Branch",
+  "country": "US",
+  "apps": 6,
+  "n": 52,
+  "share": 0.11538461538461539,
+  "by_category": {
+   "loan": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 4,
+    "n": 10,
+    "share": 0.4
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Amazon",
+  "country": "US",
+  "apps": 5,
+  "n": 52,
+  "share": 0.09615384615384616,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 5,
+    "n": 10,
+    "share": 0.5
+   }
+  }
+ },
+ {
+  "parent_company": "AppLovin",
+  "country": "US",
+  "apps": 5,
+  "n": 52,
+  "share": 0.09615384615384616,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 1,
+    "n": 8,
+    "share": 0.125
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "UserExperior",
+  "country": "\u2014",
+  "apps": 5,
+  "n": 52,
+  "share": 0.09615384615384616,
+  "by_category": {
+   "loan": {
+    "apps": 3,
+    "n": 12,
+    "share": 0.25
+   },
+   "bank": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 1,
+    "n": 8,
+    "share": 0.125
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Digital Turbine",
+  "country": "US",
+  "apps": 4,
+  "n": 52,
+  "share": 0.07692307692307693,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 4,
+    "n": 10,
+    "share": 0.4
+   }
+  }
+ },
+ {
+  "parent_company": "InMobi",
+  "country": "IN",
+  "apps": 4,
+  "n": 52,
+  "share": 0.07692307692307693,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 4,
+    "n": 10,
+    "share": 0.4
+   }
+  }
+ },
+ {
+  "parent_company": "Appodeal",
+  "country": "\u2014",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "BidMachine",
+  "country": "\u2014",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "ByteDance",
+  "country": "CN",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Dynatrace",
+  "country": "US",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 3,
+    "n": 12,
+    "share": 0.25
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "HyprMX",
+  "country": "US",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Liftoff",
+  "country": "US",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Mobvista",
+  "country": "CN",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Ogury",
+  "country": "\u2014",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "OpenTelemetry (open-source project)",
+  "country": "\u2014",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Smartlook",
+  "country": "\u2014",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "SuperAwesome",
+  "country": "GB",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Take-Two Interactive",
+  "country": "US",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Twilio",
+  "country": "US",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "Unity",
+  "country": "US",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "VK",
+  "country": "RU",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Verve Group",
+  "country": "\u2014",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Yandex",
+  "country": "RU",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "i-mobile",
+  "country": "JP",
+  "apps": 3,
+  "n": 52,
+  "share": 0.057692307692307696,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 3,
+    "n": 10,
+    "share": 0.3
+   }
+  }
+ },
+ {
+  "parent_company": "Microsoft",
+  "country": "US",
+  "apps": 2,
+  "n": 52,
+  "share": 0.038461538461538464,
+  "by_category": {
+   "loan": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Prebid.org (open-source project)",
+  "country": "\u2014",
+  "apps": 2,
+  "n": 52,
+  "share": 0.038461538461538464,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 2,
+    "n": 10,
+    "share": 0.2
+   }
+  }
+ },
+ {
+  "parent_company": "Singular",
+  "country": "US",
+  "apps": 2,
+  "n": 52,
+  "share": 0.038461538461538464,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "UXCam",
+  "country": "US",
+  "apps": 2,
+  "n": 52,
+  "share": 0.038461538461538464,
+  "by_category": {
+   "loan": {
+    "apps": 2,
+    "n": 12,
+    "share": 0.16666666666666666
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Batch",
+  "country": "FR",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "Cisco",
+  "country": "US",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Comscore",
+  "country": "US",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ },
+ {
+  "parent_company": "Huawei",
+  "country": "CN",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 1,
+    "n": 8,
+    "share": 0.125
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Mapbox",
+  "country": "US",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "New Relic",
+  "country": "US",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 1,
+    "n": 12,
+    "share": 0.08333333333333333
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "OneSignal",
+  "country": "US",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 1,
+    "n": 8,
+    "share": 0.125
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Snowplow Analytics",
+  "country": "GB",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   }
+  }
+ },
+ {
+  "parent_company": "Yahoo",
+  "country": "US",
+  "apps": 1,
+  "n": 52,
+  "share": 0.019230769230769232,
+  "by_category": {
+   "loan": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "bank": {
+    "apps": 0,
+    "n": 12,
+    "share": 0.0
+   },
+   "payments": {
+    "apps": 0,
+    "n": 10,
+    "share": 0.0
+   },
+   "investing": {
+    "apps": 0,
+    "n": 8,
+    "share": 0.0
+   },
+   "baseline": {
+    "apps": 1,
+    "n": 10,
+    "share": 0.1
+   }
+  }
+ }
+]

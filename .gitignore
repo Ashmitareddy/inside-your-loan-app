@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+# Node / SvelteKit
+node_modules/
+web/.svelte-kit/
+web/build/
+web/.vercel/
+.vercel/
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+# Secrets
+.env
+.env.*
+!.env.example
+# Notebook outputs are cleared before commit; checkpoints never committed
+.ipynb_checkpoints/
+# Verifier scratch
+verify/out/
+verify/screens/

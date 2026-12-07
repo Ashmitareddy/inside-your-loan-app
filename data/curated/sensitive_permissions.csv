@@ -1,0 +1,25 @@
+permission,sensitive_group
+READ_CONTACTS,Contacts
+WRITE_CONTACTS,Contacts
+GET_ACCOUNTS,Contacts
+READ_SMS,SMS
+RECEIVE_SMS,SMS
+SEND_SMS,SMS
+RECEIVE_MMS,SMS
+READ_CALL_LOG,Call log
+WRITE_CALL_LOG,Call log
+PROCESS_OUTGOING_CALLS,Call log
+ACCESS_FINE_LOCATION,Precise location
+ACCESS_BACKGROUND_LOCATION,Precise location
+CAMERA,Camera
+RECORD_AUDIO,Microphone
+READ_EXTERNAL_STORAGE,Storage & media
+WRITE_EXTERNAL_STORAGE,Storage & media
+READ_MEDIA_IMAGES,Storage & media
+READ_MEDIA_VIDEO,Storage & media
+READ_MEDIA_AUDIO,Storage & media
+MANAGE_EXTERNAL_STORAGE,Storage & media
+QUERY_ALL_PACKAGES,Installed-apps list
+READ_PHONE_STATE,Phone state
+READ_PHONE_NUMBERS,Phone state
+CALL_PHONE,Phone state

@@ -1,0 +1,23 @@
+{
+  "document": "Reserve Bank of India (Digital Lending) Directions, 2025",
+  "reference": "RBI/2025-26/36 DOR.STR.REC.19/21.07.001/2025-26",
+  "issued": "2025-05-08",
+  "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12848",
+  "accessed": "2026-12-07",
+  "raw_copy": "data/raw/rbi/directions_2025.html",
+  "quotes": [
+    {
+      "para": "12(i)",
+      "text": "RE shall also ensure that DLA of RE/LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc."
+    },
+    {
+      "para": "12(i)",
+      "text": "A one-time access can be taken for camera, microphone, location or any other facility necessary for the purpose of on-boarding/ KYC requirements only, with the explicit consent of the borrower."
+    }
+  ],
+  "glossary": {
+    "RE": "Regulated Entity (a bank or NBFC regulated by the RBI)",
+    "DLA": "Digital Lending App",
+    "LSP": "Lending Service Provider"
+  }
+}
