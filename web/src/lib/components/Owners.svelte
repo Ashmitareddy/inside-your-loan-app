@@ -49,8 +49,9 @@
 			<circle class="loan" cx={x(r.by_category.loan.share)} cy={barY + 8} r={5.5} />
 			<rect class="bank" x={x(r.by_category.bank.share) - 5} y={barY + 3} width={10} height={10} />
 		{/each}
-		<text class="axis-title" x={width - m.right} y={height - 4} text-anchor="end">share of apps with ≥1 tracker from the company →</text>
-		{#if gap}
+		<text class="axis-title" x={width - m.right} y={height - 4} text-anchor="end">{labelW ? 'share of apps with ≥1 tracker from the company →' : 'share of apps →'}</text>
+		{#if gap && labelW}
+			<!-- wide screens only: on phones the copy beside the chart states these numbers -->
 			{@const gi = rows.indexOf(gap)}
 			{@const gy = m.top + gi * rowH + (labelW ? 10 : 18)}
 			<g class="note">

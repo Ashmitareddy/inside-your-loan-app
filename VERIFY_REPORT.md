@@ -365,3 +365,225 @@ Ch3's source line, so it is justified.
    cache to the needed fields, and update SOURCES.md.
 9. **X2:** Replace or repair the 10 weak `tracker_owner.csv` sources, and re-check the
    Chartboost, SuperAwesome and UserExperior parents.
+
+---
+
+# Round 2 (2026-12-08, HEAD `ecc1ed8`)
+
+This round re-checks only the items that failed in round 1: B, D, E, F, G and X2. As a
+regression check I also re-ran `make verify`. It still gives 151 of 151 exact matches and
+exits 0 (`verify/out/recompute_r2.txt`), so the raw-file edits did not change any number.
+
+New verifier code this round:
+- `verify/round2.mjs`: behavioural beeswarm taps, rendered SVG text sizes, text collisions,
+  and the "Check yours" link for each app.
+
+I also cut `verify/recompute.py` to 299 lines so my own code meets the 300-line rule.
+
+| item | round 1 | round 2 |
+|---|---|---|
+| B. Claims audit | FAIL | **PASS** |
+| D. Simplicity review | FAIL | **FAIL** (trivial: one file is 3 lines over) |
+| E. Frontend review | FAIL | **FAIL** (LCP budget; one label collision at 360 px) |
+| F. Repo + README | FAIL | **PASS (local)**. A CI run on GitHub is pending the first push |
+| G. Ethics + privacy | FAIL | **PASS (working tree)**. The history rewrite is pending |
+| X2. tracker_owner.csv sources | FAIL | **PASS** |
+
+## B. Claims audit, round 2: PASS
+
+- **B1 (report links) is fixed.**
+  - `web/src/lib/data.ts:103-106` now links
+    `https://reports.exodus-privacy.eu.org/en/reports/<package_id>/latest/`.
+  - The icon-derived `report_id` is gone from `pipeline/` and `apps.json`
+    (`grep -rn report_id pipeline web/src` returns nothing).
+  - `verify/round2.mjs` opened the card for each of the 64 apps at 360 px. All 52 apps with a
+    report link exactly their own `/latest/` URL. That is the page X1 showed holds the newest
+    report and the same tracker ids.
+  - The 12 apps with no report show the "no report" text and no link.
+  - Result: `checkYoursLinks: {tested: 64, bad: []}`.
+- **B2 is fixed.** All 11 parameter claims now give the real file and constant, for example
+  `constant MIN_INSTALLS in pipeline/ingest/app_list.py`.
+  - I checked that each named constant is defined in the named file and that its value equals
+    the claim.
+  - `ci_level` is now read from `metrics.CI_LEVEL` (`pipeline/analysis/claims.py:111`).
+  - The "computed_by missing" lines in `verify/out/claims_audit_r2.txt` are a limit of my
+    path parser on the new "constant X in file" format, not a defect.
+- **B3 is fixed.** In Ch2, AppsFlyer, Meta and CleverTap now link to `{claim:ownerN_source}`.
+  These resolve to the Exodus AppsFlyer page, the Facebook Android SDK docs and
+  clevertap.com. The source line says each company name links to its cited page.
+- **B4 is fixed.**
+  - The hook chips are now built from `{claim:ownerN_name}` and `{claim:ownerN_apps}` for
+    ranks 1 to 8 (`+page.svelte:37-40`).
+  - Claims now cover the top 10 owners, and the README (lines 81-83) says charts draw from
+    `summary.json` and `apps.json`, which the same script writes.
+- Still fine:
+  - All 66 claim ids used in the copy exist.
+  - No digits sit outside claim tokens apart from kicker numbering, "CC BY 2.5" and
+    "para 12(i)".
+  - `claims.min.json` (337 entries) matches `claims.json` value for value.
+  - `ci_high_sensgroups_baseline` is now 4.0.
+
+## D. Simplicity review, round 2: FAIL (trivial)
+
+What is fixed:
+- `Network.svelte` is down from 347 to 277 lines and `+page.svelte` from 327 to 274. The 3D
+  code moved to `net3d.ts`, and the legend and closing sections are now components.
+- The palette now lives only in `global.css`. Canvas and WebGL code reads it at runtime
+  through `web/src/lib/palette.ts`. The only remaining hex literal in `web/src` is the
+  required `<meta name="theme-color">` at `+page.svelte:80`.
+
+What is still wrong:
+1. `pipeline/analysis/claims.py` grew from 279 to **303 lines**. Trim 3 lines, or move the
+   parameter-claim table into its own small module.
+2. Minor: in `exodusUrl` (`data.ts`), the `/reports/search/<id>/` branch for apps with no
+   report is never reached. `CheckYours.svelte` renders the link only when `has_report` is
+   true. Either delete that branch, or show a "request a report" link for those 12 apps.
+
+## E. Frontend review, round 2: FAIL
+
+Commands:
+- `node verify/frontend.mjs` (`verify/out/frontend.json`)
+- `node verify/round2.mjs` (`verify/out/round2.json`)
+- Lighthouse 12 mobile, run 3 times (`verify/out/lighthouse_r2.json`)
+
+All runs used a fresh `npm run build`.
+
+What is fixed or still passing:
+- **E1 (unreadable hook text) is fixed.** No SVG text renders below 12 px at 360, 390, 768
+  or 1440 (`tiny: {}` at every width). The hook chips read clearly at 360 px
+  (`verify/screens/360-hook-1200.png`).
+- **E2 (tap targets) is fixed, checked by behaviour.**
+  - I tapped at 15–20 px offsets from every dot's centre and compared the selection with the
+    dot nearest the tap point:
+    - At 360 px (touch, 3 offsets per dot): 151 of 152 taps matched.
+    - At 1440 px (mouse, 6 offsets): 290 of 308 matched.
+  - Every mismatch is a tie (two dots exactly equidistant, for example 14.4 px apart) or a
+    tap at exactly the 18 px boundary of the scaled 24-unit radius. No dot is unreachable.
+  - The effective target is a circle of about 48 px across, wherever the dots aren't packed
+    closer than that.
+- **E4 is mostly fixed.**
+  - The Owners axis title no longer overlaps the source line.
+  - The beeswarm row labels clear the median ticks (`verify/screens/1440x900-ch1.png`).
+  - On mobile the Ch1 step card no longer covers the chart (`verify/screens/360x800-ch1.png`).
+- Unchanged and passing:
+  - 0 px horizontal overflow at all 4 widths.
+  - No console errors.
+  - Reduced motion works and loads no GSAP.
+  - "Check yours" works for 64 of 64 apps.
+  - The 2D network appears in 125 ms.
+  - Initial JS is 121.6 KB gzipped (budget 150).
+  - `index.html` is 113 KB raw and 13.6 KB gzipped, down from 278 KB and 28 KB.
+  - Lighthouse scores: Performance 91 / 94 / 95, Accessibility 100, Best Practices 100,
+    SEO 100, CLS 0.024, TBT ≤ 10 ms.
+
+What is still failing:
+1. **The LCP budget is still missed: 2.6 s, 2.8 s and 3.1 s against < 2.5 s.**
+   - The LCP element is still the hook `h1`.
+   - Lighthouse splits the time as TTFB 0.45 s and **render delay 2.3 s**. FCP is 2.2 s, so
+     the whole first paint is late, not just the headline.
+   - Render-blocking CSS: 3 stylesheets, about 0.16 s of estimated savings. One of them is
+     `Network.DQ7FW5jp.css`, which belongs to the lazy-loaded Ch4 component.
+   - Fonts: `newsreader-var.woff2` (54 KB) and `instrument-sans-var.woff2` (30 KB) are both
+     preloaded.
+   - Suggested fixes:
+     - set `kit.inlineStyleThreshold` so the small CSS is inlined;
+     - keep the Network CSS out of the first page;
+     - consider `font-display: optional`, or a size-adjusted fallback, for Newsreader on the
+       `h1`.
+   - If it still misses after round 3, record it in README Limitations. The README already
+     reports LCP honestly.
+2. **One label collision at 360 px.** The Ch2 Meta annotation ("9/12 loan apps, 1/12 bank
+   apps") overlaps the Meta row's "21/52" n label and its loan dot
+   (`verify/screens/360x800-ch2.png`; `round2.json`, `render_360.overlaps`).
+   - At the same width, the Ch1 "Public: 33" annotation overlaps the "Non-finance n=10 ·
+     median 6" row label.
+   - 390, 768 and 1440 px are clean.
+
+## F. Repo + README, round 2: PASS (local). The GitHub CI run is pending the first push
+
+I ran the CI workflow's commands locally on a fresh `git clone` of HEAD `ecc1ed8`:
+- **pipeline job:**
+  - `uv sync --frozen` succeeds.
+  - `make lint`: ruff check and ruff format are clean (28 files).
+  - `make all`: 16 tests pass.
+  - `git diff --exit-code -- web/static/data data/processed/*.json` shows no diff.
+  - Total time: 10 s.
+- **web job:** `npm ci`, then `npm run check` (0 errors, 0 warnings), then `npm run build`.
+  Total time: 8 s.
+- The workflow triggers on pushes to `main`, and the local branch is `main`.
+
+Other checks:
+- `verify/` is now committed.
+- The README clone URL is now `https://github.com/Ashmitareddy/inside-your-loan-app.git`.
+
+Still open, by design: `VERIFIER_SUMMARY` (README.md:88) is filled in after this round, and
+the live-site URL is confirmed after deploy. I can't confirm a green run on GitHub until the
+repo is pushed, so the builder should check the first Actions run.
+
+## G. Ethics + privacy, round 2: PASS on the working tree. History rewrite pending
+
+Exodus pages:
+- `pipeline/ingest/exodus.py:58-64` strips the "Signed by" certificate block before saving.
+- In the working tree no cached page contains "Common Name", "Issuer", "Subject" or
+  "Serial".
+- `git grep` at HEAD finds none of the individual names seen in round 1.
+
+Play cache:
+- Search files now keep only `appId` and `title`, and details files only the 7 listed fields.
+- No e-mail address remains in `data/raw/play/`.
+- No tracked file contains a gmail, yahoo or hotmail address. The only "yahoo" hits are
+  developer.yahoo.com and aim.yahoo.com URLs.
+- `data/SOURCES.md` describes both trims ("Kept fields" and the "Signed by" note at line 34).
+
+History:
+- The old raw files are still in git history: `git log --all -S "Common Name"` lists 4
+  commits.
+- The builder plans to squash history into one fresh commit before the first push. **G only
+  holds if that rewrite happens before anything is pushed.** Check with
+  `git log --all -S "Common Name"` (it should print nothing).
+
+## X2. tracker_owner.csv sources, round 2: PASS
+
+I re-ran `uv run python -m verify.owner_sources <tmp>` at 1.5 s spacing.
+- **57 of 62** source URLs load and mention the stated parent company, up from 50.
+- All 10 rows flagged in round 1 were changed. The new rows read:
+
+| tracker | parent | new source | result |
+|---|---|---|---|
+| UserExperior | UserExperior (parent and HQ marked unverified) | Exodus tracker page 435 | The catalogue entry exists (`_trackers.json`). The note says honestly that the company domain is dead |
+| Appodeal Stack | Appodeal | appodeal.com | loads, names Appodeal |
+| ChartBoost | Take-Two Interactive | Business Wire release on Zynga closing the deal (Aug 2021) | Blocked for automated clients (HTTP 403 / timeout), so it can't be machine-verified. The ownership chain Zynga → Take-Two is correct to my knowledge |
+| Flurry | Yahoo | Wikipedia "Flurry (company)" | loads, names Yahoo |
+| Ogury Presage | Ogury | ogury.com/company | loads |
+| Pangle | ByteDance | pangleglobal.com/terms | loads, names ByteDance |
+| SuperAwesome | SuperAwesome (independent again) | SuperAwesome blog post on the buyout from Epic Games | loads, names Epic Games |
+| Branch | Branch | branch.io/about | loads |
+| Appdynamics | Cisco | Cisco newsroom: acquisition completed | loads |
+
+Bot-blocked, not dead:
+- `adjust.com` returned HTTP 429.
+- `adobe.com/experience-cloud.html` returned HTTP 301 to business.adobe.com, then a timeout or
+  403 for an automated client.
+
+Both parents (AppLovin, Adobe) are uncontroversial, so I don't count these as failures.
+
+---
+
+## Round 2: remaining fixes
+
+1. **D:** Trim `pipeline/analysis/claims.py` (303 lines) to ≤ 300. Optionally remove the
+   unreached `/reports/search/` branch of `exodusUrl`.
+2. **E1 (LCP):**
+   - Get mobile LCP under 2.5 s: inline the critical CSS (`kit.inlineStyleThreshold`), keep
+     `Network.*.css` out of the initial page, and review how the Newsreader font loads for
+     the hook `h1`.
+   - Otherwise, record the miss in README Limitations (the brief allows this after round 3).
+3. **E2 (360 px collisions):**
+   - Move the Ch2 Meta annotation off the "21/52" label at narrow widths. For example, put it
+     under the row or hide the n label for that row.
+   - Move the Ch1 "Public: 33" annotation off the "Non-finance" row label.
+4. **F/G follow-through, not failures yet:**
+   - Squash history before the first push and confirm `git log --all -S "Common Name"` is
+     empty.
+   - Push and confirm the first GitHub Actions run is green.
+   - Fill in `VERIFIER_SUMMARY`.

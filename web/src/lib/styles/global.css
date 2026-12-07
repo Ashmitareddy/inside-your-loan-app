@@ -23,7 +23,8 @@
 	src: url('/fonts/newsreader-var.woff2') format('woff2');
 	font-weight: 400 700;
 	font-style: normal;
-	font-display: swap;
+	/* preloaded; 'optional' keeps a late font from re-painting the headline (LCP) */
+	font-display: optional;
 }
 @font-face {
 	font-family: 'Newsreader';

@@ -17,7 +17,7 @@
 	let width = $state(320);
 	const R = $derived(width < 500 ? 4.5 : 6);
 	// compact rows on phones so the chart and the step card below it both fit on screen
-	const rowH = $derived(width < 500 ? 64 : 84);
+	const rowH = $derived(width < 500 ? 70 : 84);
 	const m = { top: 28, right: 16, bottom: 44, left: 16 };
 	const height = $derived(m.top + rowH * CATEGORIES.length + m.bottom);
 
@@ -137,9 +137,15 @@
 		{#if step >= 3 && top}
 			{@const d = dots.find((p) => p.a.id === top.id)}
 			{#if d}
+				{@const label = `${top.name.split(/[:\-–]/)[0].trim()}: ${top.tracker_count}`}
 				<g class="note">
-					<path d={`M${d.cx - 4},${d.cy - 9} q -10,-14 -34,-16`} />
-					<text x={d.cx - 40} y={d.cy - 27} text-anchor="end">{top.name.split(/[:\-–]/)[0].trim()}: {top.tracker_count}</text>
+					{#if width < 500}
+						<!-- phones: below the dot, clear of the row label -->
+						<text x={d.cx + R} y={d.cy + R + 14} text-anchor="end">{label}</text>
+					{:else}
+						<path d={`M${d.cx - 4},${d.cy - 9} q -10,-14 -34,-16`} />
+						<text x={d.cx - 40} y={d.cy - 27} text-anchor="end">{label}</text>
+					{/if}
 				</g>
 			{/if}
 		{/if}

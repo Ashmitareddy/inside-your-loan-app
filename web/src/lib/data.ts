@@ -98,12 +98,9 @@ export interface Network {
 	}[];
 }
 
-// Exodus serves the newest report for a package at /latest/; with no report it 404s, so
-// those apps link to the search page instead.
+// Exodus serves the newest report for a package at /latest/ (only linked for apps with one)
 export const exodusUrl = (a: App) =>
-	a.has_report
-		? `https://reports.exodus-privacy.eu.org/en/reports/${a.id}/latest/`
-		: `https://reports.exodus-privacy.eu.org/en/reports/search/${a.id}/`;
+	`https://reports.exodus-privacy.eu.org/en/reports/${a.id}/latest/`;
 
 export function fmtDate(iso: string | null): string {
 	if (!iso) return '—';

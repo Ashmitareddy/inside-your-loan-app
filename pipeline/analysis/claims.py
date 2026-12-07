@@ -36,17 +36,9 @@ class Claims:
             raise ValueError(f"duplicate claim id {id_}")
         if isinstance(value, float):
             value = int(value) if value.is_integer() else round(value, 4)
-        self.rows.append(
-            {
-                "id": id_,
-                "value": value,
-                "unit": unit,
-                "n": n,
-                "description": description,
-                "source_file": source_file,
-                "computed_by": computed_by,
-            }
-        )
+        keys = ("id", "value", "unit", "n", "description", "source_file", "computed_by")
+        vals = (id_, value, unit, n, description, source_file, computed_by)
+        self.rows.append(dict(zip(keys, vals, strict=True)))
 
 
 def short_name(app_name: str) -> str:

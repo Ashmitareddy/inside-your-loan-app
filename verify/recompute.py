@@ -1,11 +1,6 @@
-"""Independent recomputation of the published numbers, straight from data/raw.
-
-Written by the verifier. Imports nothing from pipeline/. Parses the cached Exodus HTML
-with regexes (a different method from the pipeline's BeautifulSoup parser), rebuilds the
-per-app tables, recomputes the headline numbers and compares them with
-web/static/data/claims.json.
-
-Run: uv run python -m verify.recompute     (exit code 1 on any mismatch)
+"""Verifier's independent recomputation from data/raw (imports nothing from pipeline/).
+Regex-parses the cached Exodus HTML, recomputes the claims and compares with claims.json.
+Run: uv run python -m verify.recompute   (exit code 1 on any mismatch)
 """
 
 from __future__ import annotations
@@ -233,7 +228,6 @@ def main() -> int:
     (p1, p2), pc = pair.most_common(1)[0]
     out["top_pair"] = f"{p1} + {p2}"
     out["top_pair_apps"] = pc
-    out["top_pair_runner_up"] = pair.most_common(3)
 
     from datetime import datetime
 
@@ -291,12 +285,11 @@ def main() -> int:
     print("\nnotes:")
     for n in notes:
         print("  -", n)
-    print("  - top 3 tracker pairs:", out["top_pair_runner_up"])
+    print("  - top 3 tracker pairs:", pair.most_common(3))
     print("  - report created dates by category:")
     for c in CATS:
         print(f"      {c}: {sorted(rep[p]['created'] for p in by_cat[c])}")
-    not_in_claims = sorted(k for k in out if k not in CLAIMS)
-    print("  - recomputed but not a claim id:", not_in_claims)
+    print("  - recomputed but not a claim id:", sorted(k for k in out if k not in CLAIMS))
     (ROOT / "verify/out").mkdir(exist_ok=True)
     (ROOT / "verify/out/recomputed.json").write_text(json.dumps(out, indent=1, default=str))
     return 1 if exact_bad or header_mismatch else 0

@@ -85,11 +85,20 @@ Full details, row counts at each step and the apps with no report are in
   and CI fails if the committed outputs differ from a fresh run.
 - **Inter-rater agreement:** not applicable; no item is labelled by hand except the
   tracker → company table, which carries one source URL per row.
-- **Independent verification:** VERIFIER_SUMMARY
-- **Lighthouse (mobile):** Performance 94 · Accessibility 100 · Best Practices 100 · SEO 100
-  (Lighthouse 12, mobile preset, local gzip-served production build, 2026-12-07; LCP 2.7 s,
-  TBT ≤ 60 ms, CLS 0.02). Initial JS about 75 KB gzipped (about 122 KB once GSAP loads, after first
-  paint); `3d-force-graph` loads only when a reader asks for 3D. Re-run on the live URL after deploy.
+- **Independent verification:** a separate agent with fresh context checked the repo against
+  the brief's checklist and wrote its own code in `verify/` (report: [VERIFY_REPORT.md](VERIFY_REPORT.md)).
+  - Its own parser of the raw Exodus pages reproduces 151 of 151 claims exactly, and
+    `make verify` re-runs that check.
+  - A fresh re-scrape of 5 apps matched the cached reports.
+  - The app selection re-derives exactly from the rules.
+  - 57 of 62 company sources load and name the parent. The other 5 block automated clients
+    and were checked by hand.
+  - Round 1 found real bugs: wrong report links, personal data in raw files, weak sources and
+    unreadable mobile text. All were fixed in rounds 2–3.
+- **Lighthouse (mobile):** Performance 94–95 · Accessibility 100 · Best Practices 100 · SEO 100
+  (Lighthouse 12, mobile preset, three runs on the gzip-served production build, 2026-12-08).
+  CLS 0.02, TBT ≤ 20 ms. Initial JS is about 120 KB gzipped including GSAP; `3d-force-graph`
+  loads only when a reader asks for 3D. LCP is 2.6 s, just over the 2.5 s target (see Limitations).
 
 ## Run it yourself
 
@@ -152,6 +161,9 @@ web/          SvelteKit site (copy in src/lib/copy/story.json, data in static/da
 - **Categories come from titles.** A lender that titles itself "UPI, Personal Loans" counts as
   payments. The rule is mechanical on purpose (no hand-sorting), so read categories as "how the
   app describes itself".
+- **Page speed.** Simulated mobile LCP is 2.6 s against a 2.5 s target, even though nothing
+  blocks rendering: the headline is in the first 14 KB of HTML and its font is preloaded. The
+  rest is the simulated slow-4G time to download the page's JavaScript and fonts.
 - **Ethics.** No personal data is collected: only app and company metadata. No app or company is
   accused of anything. The site describes what is packaged in each app and links the primary
   source. The RBI directions are quoted, not interpreted as a legal finding about any app. Nothing
