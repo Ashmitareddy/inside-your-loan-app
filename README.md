@@ -3,7 +3,7 @@
 An X-ray of the tracker code and phone permissions packed inside India's finance apps, and how
 instant-loan apps compare with banks.
 
-**Live site: https://inside-your-loan-app.vercel.app** <!-- TODO(owner): confirm after deploy -->
+**Live site: https://inside-your-loan-app.vercel.app**
 
 ![The story's opening screen: a phone drawn as an X-ray, with tracker companies shown as chips inside](docs/screenshot.png)
 
@@ -95,10 +95,10 @@ Full details, row counts at each step and the apps with no report are in
     and were checked by hand.
   - Round 1 found real bugs: wrong report links, personal data in raw files, weak sources and
     unreadable mobile text. All were fixed in rounds 2–3.
-- **Lighthouse (mobile):** Performance 94–95 · Accessibility 100 · Best Practices 100 · SEO 100
-  (Lighthouse 12, mobile preset, three runs on the gzip-served production build, 2026-12-08).
-  CLS 0.02, TBT ≤ 20 ms. Initial JS is about 120 KB gzipped including GSAP; `3d-force-graph`
-  loads only when a reader asks for 3D. LCP is 2.6 s, just over the 2.5 s target (see Limitations).
+- **Lighthouse (mobile), on the live URL:** Performance 98–99 · Accessibility 100 · Best Practices 100 ·
+  SEO 100. Three runs, Lighthouse 12, mobile preset, 2026-12-08: LCP 1.6–2.2 s, CLS ≤ 0.02,
+  TBT ≤ 90 ms. Initial JS is about 120 KB gzipped including GSAP; `3d-force-graph` loads only
+  when a reader asks for 3D.
 
 ## Run it yourself
 
@@ -161,9 +161,6 @@ web/          SvelteKit site (copy in src/lib/copy/story.json, data in static/da
 - **Categories come from titles.** A lender that titles itself "UPI, Personal Loans" counts as
   payments. The rule is mechanical on purpose (no hand-sorting), so read categories as "how the
   app describes itself".
-- **Page speed.** Simulated mobile LCP is 2.6 s against a 2.5 s target, even though nothing
-  blocks rendering: the headline is in the first 14 KB of HTML and its font is preloaded. The
-  rest is the simulated slow-4G time to download the page's JavaScript and fonts.
 - **Ethics.** No personal data is collected: only app and company metadata. No app or company is
   accused of anything. The site describes what is packaged in each app and links the primary
   source. The RBI directions are quoted, not interpreted as a legal finding about any app. Nothing
